@@ -1,0 +1,1621 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcfbf6">
+  <meta name="description" content="芽问岛原创 MBTI 四维人格偏好自测。56 道日常情境题，可选 40 题版，每题都能查看白话解释。">
+  <meta name="referrer" content="no-referrer">
+  <title>芽问岛 Budquiry · MBTI 人格测试</title>
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTMzZjM2IiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8cGF0aCBkPSJNMjkuNSAyM1EyOSA5IDEyIDlRMTMgMjMgMjkuNSAyM1oiIGZpbGw9IiNhNGQ3N2YiLz4KICA8cGF0aCBkPSJNMjkuNSAyMlEyNyA1IDQ1IDNRNDYgMTkgMjkuNSAyMloiIGZpbGw9IiM3M2NhOTQiLz4KICA8cGF0aCBkPSJNMyAzOUM0IDI5IDEyIDIwIDI4IDIwQzQ0IDE5IDU0IDI5IDU2IDM5QzU4IDUwIDQ2IDUyIDMwIDUyQzEzIDUyIDEgNTAgMyAzOVoiIGZpbGw9IiM4YmQzYTkiLz4KICA8cGF0aCBkPSJNMTguNSAzNHYyLjVtMjItMi41djIuNSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPHBhdGggZD0iTTI1IDM3cTQuNSA2IDkgMCIvPgogIDxwYXRoIGQ9Ik0xMiA0MGg0bTI3IDBoNCIgc3Ryb2tlPSIjZmZmMWIxIiBzdHJva2Utd2lkdGg9IjMuNSIvPgo8L3N2Zz4NCg==" type="image/svg+xml">
+  <style>
+
+:root {
+  --bg:#fdfcf7;
+  --ink:#202d2a;
+  --muted:#5c6863;
+  --green:#12745e;
+  --deep:#105a4b;
+  --line:#e3e7dd;
+  --radius:24px;
+  color:var(--ink);background:var(--bg);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-synthesis:none;
+  text-rendering:optimizeLegibility;
+}
+* {box-sizing:border-box}
+body,h1,h2,h3,h4,p,ul {margin:0}
+body {min-width:300px}
+body:has(dialog[open]) {overflow:hidden}
+body,button,a,summary {-webkit-tap-highlight-color:transparent}
+button,summary,a {touch-action:manipulation}
+button {font:inherit;color:inherit;border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.5em;cursor:pointer;transition:color .17s,background .17s,transform .17s,border-color .17s,box-shadow .17s}
+button:disabled {cursor:default;opacity:.42}
+button:active:not(:disabled) {transform:scale(.98)}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible+span {outline:3px solid #298870;outline-offset:4px}
+main:focus {outline:none}
+p {line-height:1.82;text-wrap:pretty}
+svg {display:block;flex-shrink:0}
+a {color:var(--green);text-underline-offset:3px}
+b,strong,h1,h2,h3,h4 {font-weight:750}
+.wrap {width:min(1140px,88%);margin-inline:auto}
+#header {border-bottom:1px solid var(--line)}
+.topbar,.brand,nav,.metadata,.metadata span,.ctas,.foot,.hero,.dimensions h2,.tile-top,.dialog-actions,.scene,.spec,.modal-top,.progress-head,.instruction,.alt,.quiz-nav,.legend,.break-head,.axis-label,.reflection,.type-code,.operations,.details-header,.review-a {display:flex;align-items:center}
+.topbar {height:84px;gap:clamp(24px,3.6vw,56px)}
+.brand {gap:10px;margin-right:auto;font-weight:850;font-size:26px;color:#163f35;letter-spacing:1.5px}
+.brand img {width:45px;height:45px}
+.brand span {font:700 20px/1 "Trebuchet MS",Arial,sans-serif;letter-spacing:-.65px;color:#194b40;margin-left:-2px;padding-top:5px}
+nav {height:100%;gap:clamp(26px,3vw,48px)}
+nav button {font-size:16px;font-weight:520;height:100%;color:#405049;position:relative}
+nav button[aria-current] {color:var(--green);font-weight:720}
+nav button[aria-current]::after {content:'';position:absolute;height:3px;border-radius:4px;bottom:16px;background:var(--green);width:28px}
+.menu {display:none}
+.pill,.secondary {border:1.4px solid #abc5b9;color:var(--deep);font-weight:650;border-radius:100px}
+.pill {font-size:15px;padding:0 20px;min-height:42px}
+.hero {justify-content:space-between;gap:0;padding:clamp(58px,5.35vw,86px) 0 clamp(52px,4.7vw,80px)}
+.intro {width:49%;padding:0 0 0 6px;position:relative}
+.hero h1 {display:inline-block;position:relative;font-size:clamp(38px,4.82vw,66px);line-height:1.21;font-weight:860;letter-spacing:-.033em;color:#1e2c28;white-space:nowrap}
+.hero h1 span {font:850 1.085em/1.1 "Arial Rounded MT Bold","Arial Black","Noto Sans SC",sans-serif;color:var(--green);letter-spacing:-.038em;position:relative;display:inline-block;isolation:isolate}
+.swoosh {position:absolute;z-index:-1;left:0;bottom:-.065em;width:100%;height:.225em}
+.rays {position:absolute;right:-.55em;width:.59em;top:-.16em}
+.intro>p {margin:28px 0 24px;line-height:1.9;font-size:clamp(15px,1.385vw,19px);color:#4e5b56;font-weight:430;letter-spacing:.014em}
+.metadata {gap:clamp(10px,1.25vw,19px);color:#4a5c54;font-weight:520;font-size:clamp(13px,1.08vw,15px)}
+.metadata span {gap:7px}
+.metadata svg {color:var(--green)}
+.metadata i {width:1px;height:14px;background:#ccd4ca}
+.ctas {gap:18px;margin-top:37px}
+.primary,.secondary {min-height:49px;padding:0 25px;font-size:16px;border-radius:99px;white-space:nowrap;font-weight:650;gap:10px}
+.primary {color:#fff;background:var(--green)}
+.ctas button {height:58px;letter-spacing:.025em;font-size:18px}
+.ctas .primary {width:208px;gap:22px;box-shadow:0 5px 0 #115847}
+.ctas .secondary {width:167px;border:1.5px solid #599688}
+.ctas .primary:active {transform:translateY(3px);box-shadow:0 2px 0 #115847}
+.resume {position:absolute;bottom:-43px;font-size:14px;color:var(--muted)}
+.resume button {margin-left:1em}
+.hero-art {display:block;width:50%;height:auto;mix-blend-mode:multiply;margin-right:-.45%;user-select:none}
+.dimensions {padding-bottom:66px}
+.dimensions h2 {font-size:27px;font-weight:770;letter-spacing:.05em;justify-content:center;gap:14px;margin:0 0 29px}
+.spark:first-child {transform:scaleX(-1)}
+.tiles {display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tone0 {--tint:#fff0df;--edge:#f9debe;--accent:#a24e17;--chart:#ed9345}
+.tone1 {--tint:#f0ebfb;--edge:#e1d9f6;--accent:#69469b;--chart:#a183d5}
+.tone2 {--tint:#e6f4e9;--edge:#ceead7;--accent:#2a714e;--chart:#63b182}
+.tone3 {--tint:#fff6d7;--edge:#f3e6b5;--accent:#926313;--chart:#e5b342}
+.tile {border-radius:var(--radius);background:var(--tint);padding:20px 25px 25px;align-items:flex-start;flex-direction:column;gap:6px;text-align:left;border:1px solid var(--edge)}
+.tile-top {gap:15px;width:100%;margin-bottom:6px}
+.tile .mascot {width:70px;height:70px;margin-left:-5px;transition:transform .3s}
+.tile-top>svg:last-child {margin-left:auto;align-self:flex-start;margin-top:5px;color:var(--accent)}
+.letters {font:750 23px/1.15 "Trebuchet MS",Arial,sans-serif;color:var(--accent);white-space:nowrap;letter-spacing:.02em}
+.letters b {font-size:.9em;font-weight:500;opacity:.65}
+.tile strong {font-size:21px;letter-spacing:.02em}
+.prompt {color:#53615a;font-size:15px}
+.foot {min-height:75px;border-top:1px solid var(--line);font-size:13px;color:#68736e;justify-content:space-between}
+.foot button,.link {font-weight:580;color:var(--green)}
+@media(hover:hover){
+ nav button:hover,.foot button:hover,.link:hover:not(:disabled) {color:var(--deep)}
+ .pill:hover,.secondary:hover {background:#e7f3eb;border-color:var(--green)}
+ .primary:hover:not(:disabled) {background:var(--deep)}
+ .tile:hover {transform:translateY(-4px);box-shadow:0 8px 18px #223d2f0a}
+ .tile:hover .mascot {transform:rotate(-9deg) scale(1.08)}
+ .close:hover,.record:hover,.numbers button:hover,.mobile-actions button:hover {background:#eef6ef}
+ .level:hover {border-color:var(--c)}
+}
+
+
+.hero-art {filter:contrast(1.035) brightness(1.008)}
+dialog {width:min(540px,92%);max-width:none;max-height:88dvh;padding:0;border:1px solid var(--line);border-radius:26px;color:var(--ink);background:#fffefa;box-shadow:0 20px 80px #0a312522;overscroll-behavior:contain;scrollbar-width:thin}
+dialog::backdrop {background:#102c275e;backdrop-filter:blur(4px)}
+dialog.wide {width:min(710px,94%)}
+.modal-top {position:sticky;top:0;z-index:3;padding:22px 28px 18px;justify-content:space-between;border-bottom:1px solid var(--line);background:#fffefa}
+.modal-top h2 {font-size:22px}
+.close {width:36px;height:36px;color:#52615a;border-radius:50%;background:#f2f4ed}
+.modal-body {padding:25px 28px 30px}
+.modal-body h3:not(.question) {font-size:18px;margin:22px 0 5px}
+.modal-body p,.scene p,.record small {font-size:15px;color:#4a5c56}
+.scene {gap:16px;background:var(--tint);padding:20px;border-radius:16px}
+.scene b {display:block;margin-bottom:5px}
+.scene .mascot {width:80px}
+.spec {gap:8px;margin-top:22px;align-items:flex-start;border-top:1px solid var(--line);padding-top:16px}
+.spec svg {margin-top:4px;color:var(--green)}
+.dialog-actions,.details-header {justify-content:space-between;gap:10px;margin-top:26px}
+summary {list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between}
+summary::-webkit-details-marker {display:none}
+details[open]>summary>svg:last-child {transform:rotate(180deg)}
+.accordion {border-bottom:1px solid var(--line)}
+.accordion summary {font-weight:630;gap:16px;padding:19px 0}
+.accordion p {padding-bottom:18px}
+.modal-body>.accordion:first-child summary{padding-top:3px}
+.more {margin-top:24px}
+.callout,.hint p,.demo-feedback,.reflection {padding:14px 18px;border-radius:14px;background:#edf6ed;color:#355746}
+.ref {border-bottom:1px solid var(--line);padding:18px 0}
+.ref:last-child {border-bottom:none;padding-bottom:0}
+.ref h4 {margin:5px 0;font-size:17px}
+.ref small {color:var(--muted);font-size:14px}
+.ref a {display:block;margin:8px 0 0;font-size:14px}
+.ref a svg {display:inline;vertical-align:middle}
+.record,.mobile-actions button {width:100%;justify-content:space-between;text-align:left;padding:18px 12px;border-bottom:1px solid var(--line);font-weight:700}
+.record small {display:block;font-size:14px;font-weight:400;margin-top:4px}
+.empty {display:grid;justify-items:center;gap:18px;margin-top:24px}
+.empty svg.mascot {width:100px}
+.danger {margin-top:26px;color:#a64826}
+#notice:not(:empty) {position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#213d34;color:white;font-weight:500;z-index:4;padding:12px 22px;font-size:14px;border-radius:12px;max-width:95%;width:max-content}
+.quiz-wrap,.report {width:min(820px,91%);margin:44px auto 70px}
+.progress-head {justify-content:space-between;font-size:15px;color:var(--muted)}
+.progress-head b {font-size:22px;color:var(--ink);font-weight:730}
+.progress-head button {color:var(--green);font-weight:600;min-height:38px}
+progress {display:block;width:100%;height:8px;margin:12px 0 27px;accent-color:var(--green);border:0;background:#e4ebe2;border-radius:8px;overflow:hidden}
+progress::-webkit-progress-bar {background:#e4ebe2}
+progress::-webkit-progress-value {background:var(--green);border-radius:8px}
+.paper,.report-intro,.breakdown {border-radius:26px;border:1px solid #dfe4d9;background:#fff;box-shadow:0 6px 20px #253a2607}
+.paper {padding:31px 43px 29px}
+.instruction {gap:10px;font-size:15px;color:var(--muted)}
+.instruction .mascot {width:43px}
+.question {margin:14px 0 24px;line-height:1.55;font-size:clamp(22px,2.12vw,27px);font-weight:720;text-wrap:pretty;letter-spacing:.005em}
+.alternatives {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.alt {gap:12px;padding:18px;border-radius:16px;font-weight:600;font-size:17px;line-height:1.6;min-height:95px}
+.alt-a,.level0,.level1 {--c:#167360;--pale:#e8f5ef}
+.alt-b,.level3,.level4 {--c:#705594;--pale:#f2edfc}
+.alt {background:var(--pale)}
+.alt span {width:32px;height:32px;flex-shrink:0;display:grid;place-items:center;border-radius:50%;color:#fff;background:var(--c);font:700 17px/1 Arial,sans-serif}
+.hint {margin:13px 0 20px}
+.hint summary {font-size:14px;justify-content:flex-start;color:var(--green);font-weight:580;gap:5px;padding:8px 0;width:fit-content}
+.hint p {margin-top:4px;color:#4a574e;line-height:1.75;font-size:15px;background:#fbf6e8}
+.chooser {display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.level2 {--c:#637068;--pale:#f1f4ef}
+.level {border:1.5px solid #e3e7e2;border-radius:14px;display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--c);min-height:98px;font-weight:620;position:relative;background:white;white-space:nowrap;line-height:1.5}
+.ring {width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--c);color:transparent}
+.level1 .ring,.level3 .ring {width:26px;height:26px;margin:3px}
+.level2 .ring {width:22px;height:22px;margin:5px}
+.level2 .ring svg {width:14px}
+.level[aria-pressed=true] {box-shadow:inset 0 0 0 1px var(--c);border-color:var(--c);background:var(--pale)}
+.level[aria-pressed=true] .ring {color:#fff;background:var(--c)}
+.skip-wrap {text-align:center;margin:19px 0 -4px}
+.skip {font-size:14px;color:var(--muted);min-height:34px;padding:4px 14px;border-radius:20px}
+.skip[aria-pressed=true] {background:#fff2ce;color:#78510d}
+.quiz-nav {margin-top:24px;display:grid;grid-template-columns:1fr auto 1fr;gap:10px}
+.quiz-nav .primary {justify-self:end}
+.quiz-nav .link {justify-self:start;min-height:44px}
+.switch {font-size:14px;color:#49665c;cursor:pointer;display:flex;align-items:center;gap:8px;position:relative;min-height:40px}
+.switch input {position:absolute;opacity:0}
+.switch span {display:block;height:22px;width:38px;background:#adb8b0;border-radius:15px;padding:3px;transition:.2s}
+.switch span::before {content:'';width:16px;height:16px;display:block;background:#fff;border-radius:100%;transition:.2s}
+.switch input:checked+span {background:var(--green)}
+.switch input:checked+span::before {transform:translateX(16px)}
+.local-tip,.endnote {margin:26px 0 0;color:var(--muted);font-size:13px;text-align:center}
+.local-tip span {margin-left:8px}
+.demo-note {color:var(--green);font-size:14px}
+.demo .question {font-size:23px}
+.demo .alt {font-size:16px}
+.demo-feedback {font-size:15px;margin-top:18px;line-height:1.7}
+.legend {font-size:14px;color:var(--muted);justify-content:space-between}
+.numbers {display:grid;grid-template-columns:repeat(8,1fr);gap:9px;margin:20px 0}
+.numbers button {aspect-ratio:1;border-radius:11px;font-size:15px;font-weight:600}
+.blank {color:#68736d;background:#f1f2ef}
+.done {color:var(--deep);background:#d9efe2}
+.skipped {color:#885c26;background:#ffe9b6}
+.numbers button[aria-current] {outline:2px solid var(--green);outline-offset:1px}
+.report {max-width:780px;margin-top:28px}
+.report-intro {margin:20px auto 38px;text-align:center;padding:30px 40px 34px;background:#eef7ef;border-color:#dce9dd}
+.report-intro h1 {font-size:18px;color:#426055;font-weight:630}
+.type-code {justify-content:center;gap:22px;color:var(--green);font:800 58px/1.3 "Trebuchet MS","Noto Sans SC",sans-serif;letter-spacing:3px;margin:11px 0}
+.report-intro strong {font-size:18px}
+.report-intro p {font-size:16px;text-align:left;max-width:600px;margin:16px auto 24px;color:#465952}
+.operations {justify-content:center;gap:15px}
+.operations .secondary {background:#ffffffa6}
+.details-header h2 {font-size:23px}
+.reading {font-size:15px;margin:9px 0 24px;color:var(--muted)}
+.breakdown {padding:22px 33px 0;margin:20px 0;border-color:var(--edge)}
+.break-head {gap:9px;font-size:17px}
+.break-head .mascot {width:53px;margin-left:-5px}
+.break-head b {margin-left:auto;font-size:15px;padding:6px 13px;background:var(--tint);border-radius:25px;color:var(--accent)}
+.axis-label {margin:23px 0 10px;font-size:15px;font-weight:600;justify-content:space-between}
+.track {height:10px;background:linear-gradient(90deg,var(--chart),var(--tint),var(--chart));border-radius:8px;position:relative;margin:0 9px 22px}
+.track:before {content:'';position:absolute;left:50%;height:16px;top:-3px;border-left:1px solid var(--ink)}
+.track i {position:absolute;top:50%;transform:translate(-50%,-50%);width:20px;height:20px;background:#fff;border:6px solid var(--accent);border-radius:50%}
+.breakdown p {font-size:16px}
+.reflection {gap:9px;line-height:1.72;background:var(--tint);font-size:15px;color:#42504b;align-items:flex-start;margin:15px 0}
+.reflection svg {margin-top:3px;color:var(--accent)}
+.breakdown .accordion {border-bottom:none;border-top:1px solid var(--line)}
+.breakdown summary {font-size:14px;color:var(--green);font-weight:560}
+.breakdown ul {padding:0 0 16px;list-style:none}
+.breakdown li {border-top:1px dashed var(--line);padding:14px 0;font-size:15px;line-height:1.65}
+.review-a {font-size:14px;margin-top:5px;justify-content:space-between;gap:12px;color:var(--muted)}
+.review-a b {white-space:nowrap;color:var(--accent)}
+.breakdown small {color:var(--muted)}
+
+
+@media(min-width:1051px) and (max-height:830px) {
+ .topbar {height:74px}
+ .hero {padding:42px 0}
+ .dimensions h2 {margin-bottom:22px}
+ .dimensions {padding-bottom:40px}
+ .tile {padding-top:17px;padding-bottom:21px}
+}
+@media(max-width:1120px){
+ .wrap {width:90%}
+ .tiles {gap:14px}
+ .tile {padding:17px 18px 22px}
+ .tile-top {gap:11px}
+ .letters {font-size:20px}
+ .tile .mascot {width:61px;height:61px}
+ .ctas {margin-top:28px}
+ .ctas button {max-width:45%;height:53px;font-size:16px;padding-inline:16px}
+ .intro>p {margin:20px 0}
+ .prompt {font-size:14px}
+}
+@media(max-width:920px){
+ .topbar {height:72px;gap:24px}
+ nav {gap:22px}
+ nav button {font-size:15px}
+ nav button[aria-current]::after {bottom:11px}
+ .brand span {font-size:17px}
+ .brand {font-size:23px;gap:7px}
+ .brand img {width:40px;height:40px}
+ .pill {padding:0 14px;font-size:14px}
+ .intro {padding:0;width:51%}
+ .hero-art {width:48.5%}
+ .intro>p {font-size:14px}
+ .metadata {gap:9px;font-size:12px}
+ .metadata span {gap:4px}
+ .metadata svg {width:17px}
+ .ctas {gap:12px}
+ .ctas .primary {gap:13px}
+ .dimensions h2 {font-size:24px}
+ .tile {padding:15px 13px 18px;border-radius:19px}
+ .tile .mascot {width:50px;height:50px;margin-left:-3px}
+ .tile-top {gap:7px}
+ .tile-top>svg:last-child {width:16px;margin-top:2px}
+ .tile strong {font-size:18px}
+ .letters {font-size:18px}
+ .prompt {font-size:13px}
+}
+@media(max-width:760px){
+ .wrap {width:89.5%;max-width:530px}
+ .topbar {height:66px;gap:14px;max-width:none}
+ .brand {font-size:22px}
+ .brand img {width:36px;height:36px}
+ .brand span {font-size:16px;margin-left:-3px}
+ .menu {display:inline-flex;min-height:40px}
+ nav {display:none}
+ .pill {min-height:36px;padding:0 13px;font-size:13px}
+ .hero {text-align:center;flex-direction:column;padding:38px 0 31px;gap:32px}
+ .hero-art {width:90%;max-width:345px;margin:0 auto}
+ .intro {width:100%}
+ .hero h1 {font-size:clamp(33px,10.8vw,53px)}
+ .intro>p {font-size:clamp(13px,3.8vw,17px);margin:17px 0 15px;letter-spacing:0}
+ .metadata {justify-content:center;gap:clamp(7px,2.8vw,16px);font-size:clamp(11.8px,3.26vw,14.5px)}
+ .metadata span {gap:5px}
+ .ctas {justify-content:center;gap:13px;margin-top:23px}
+ .ctas button {height:50px;max-width:unset;font-size:16px;padding-inline:8px;min-height:0}
+ .ctas .primary {width:51%;max-width:196px;box-shadow:0 4px 0 #115847}
+ .ctas .secondary {width:42%;max-width:160px}
+ .resume {position:static;margin-top:20px}
+ .dimensions {padding-bottom:35px}
+ .dimensions h2 {font-size:21px;margin-bottom:19px;gap:8px}
+ .spark {width:30px}
+ .tiles {grid-template-columns:1fr 1fr;gap:12px}
+ .tile {padding:12px 13px 17px;gap:4px}
+ .tile-top {margin-bottom:4px}
+ .prompt {font-size:clamp(12px,3.24vw,14px)}
+ .foot {flex-direction:column-reverse;justify-content:center;gap:12px;padding:20px 0;font-size:12px}
+ .quiz-wrap,.report {margin:22px auto 35px}
+ .paper,.breakdown,.report-intro {padding:22px 20px}
+ .paper {border-radius:22px}
+ progress {margin:9px 0 17px;height:7px}
+ .progress-head b {font-size:19px}
+ .instruction {font-size:14px;gap:7px}
+ .instruction .mascot {width:36px}
+ .question,.demo .question {margin:13px 0 18px;font-size:21px;line-height:1.5}
+ .alternatives {grid-template-columns:1fr;gap:10px}
+ .alt,.demo .alt {min-height:65px;font-size:16px;padding:15px 14px;gap:11px}
+ .alt span {width:27px;height:27px;font-size:15px}
+ .hint {margin:10px 0 14px}
+ .chooser {gap:6px}
+ .level {min-height:84px;font-size:14px;border-radius:12px;gap:6px}
+ .ring {width:28px;height:28px}
+ .level1 .ring,.level3 .ring {width:24px;height:24px;margin:2px}
+ .level2 .ring {width:20px;height:20px;margin:4px}
+ .skip-wrap {margin-top:12px}
+ .quiz-nav {gap:7px;grid-template-columns:1fr auto 1fr;margin-top:18px}
+ .quiz-nav .primary,.operations button,.dialog-actions button {font-size:15px;min-height:45px;gap:6px;padding:0 16px}
+ .quiz-nav .link,.dialog-actions .link {gap:4px;font-size:15px;padding:0}
+ .switch {font-size:13px;gap:6px}
+ .local-tip span {display:none}
+ .modal-body {padding:19px 20px 22px}
+ .modal-top {padding:15px 18px}
+ .modal-top h2 {font-size:20px}
+ .scene {padding:14px;gap:12px}
+ .scene .mascot {width:54px}
+ .demo-feedback {padding:12px 14px;font-size:14px}
+ .dialog-actions {margin-top:19px}
+ .operations {gap:9px}
+ .report-intro p,.breakdown p,.modal-body p {font-size:15px}
+ .report-intro {margin-bottom:25px}
+ .report-intro strong {font-size:16px}
+ .type-code {font-size:44px;gap:12px}
+ .details-header h2 {font-size:21px}
+ .break-head .mascot {width:42px}
+ .breakdown {padding-bottom:0}
+ .break-head h3 {font-size:18px}
+ .break-head b {font-size:14px;padding:5px 10px}
+ .axis-label {font-size:14px}
+ .reflection {padding:12px 14px;font-size:14px}
+ .numbers {gap:6px;grid-template-columns:repeat(5,1fr)}
+ .numbers button {aspect-ratio:auto;min-height:39px}
+}
+@media(max-width:520px){
+ .level {min-height:76px;font-size:clamp(11px,3.15vw,14px);gap:7px;letter-spacing:-.02em}
+ .chooser {gap:5px}
+ .alt,.demo .alt {font-size:15px;min-height:63px;padding:12px 11px;gap:9px}
+ .paper,.report-intro,.breakdown {padding:16px}
+ .breakdown {padding-bottom:0}
+ .quiz-wrap {margin-top:14px;width:92%}
+ .question,.demo .question {font-size:20px}
+ .quiz-nav .primary {font-size:14px;padding:0 12px;gap:3px}
+ .quiz-nav .primary svg {width:16px}
+ .modal-body {padding-inline:16px}
+ .local-tip {margin-top:17px}
+}
+@media(max-width:380px){
+ .brand span {display:none}
+ .hero {padding:30px 0}
+ .metadata {gap:6px;font-size:11.5px}
+ .metadata span {gap:3px}
+ .metadata svg {width:15px}
+ .intro>p {font-size:3.8vw}
+ .tiles {gap:9px}
+ .tile {padding:10px}
+ .tile .mascot {width:40px;height:40px}
+ .tile-top {gap:4px}
+ .tile-top>svg:last-child {width:14px}
+ .letters {font-size:16px}
+ .paper,.modal-body {padding-inline:12px}
+ .switch,.quiz-nav .link,.quiz-nav .primary {font-size:12.5px}
+ .switch span {width:32px;height:18px}
+ .switch span::before {width:12px;height:12px}
+ .switch input:checked+span::before {transform:translateX(14px)}
+ .quiz-nav .primary {padding-inline:9px}
+ .quiz-nav .primary svg {display:none}
+ .operations button,.dialog-actions button {font-size:14px;padding:0 12px}
+ .level {font-size:11.5px}
+ .level .ring {transform:scale(.88)}
+ .question,.demo .question {font-size:18px}
+ .instruction {font-size:13px}
+ .break-head {gap:4px}
+ .break-head h3 {font-size:16px}
+ .break-head b {font-size:12px}
+ .type-code {font-size:36px}
+ .scene {display:block}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after {transition:none!important}
+}
+@media print {
+ @page {size:A4;margin:13mm}
+ body,:root {background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ header,footer,.operations,.progress-head button,.details-header button,.breakdown .accordion,dialog,#notice {display:none!important}
+ .report {width:100%;margin:0}
+ .report-intro {padding:12px;margin:8px 0}
+ .report-intro p,.breakdown p,.reflection,.reading {font-size:12px;line-height:1.5;margin:5px 0}
+ .report-intro strong,.break-head h3,.break-head b,.axis-label {font-size:13px}
+ .type-code {font-size:30px;margin:1px 0}
+ .details-header {margin-top:12px}
+ .details-header h2,.report-intro h1 {font-size:16px}
+ .breakdown {margin:8px 0;padding:5px 16px;break-inside:avoid}
+ .break-head .mascot {width:32px}
+ .axis-label {margin:1px 0 5px}
+ .track {height:6px;margin:0 8px 8px}
+ .track i {height:14px;width:14px;border-width:4px}
+ .track:before {height:12px}
+ .reflection {padding:6px 12px}
+ .endnote {font-size:11px;margin:10px 0}
+}
+
+
+.contrast {margin:14px 0;display:grid;gap:9px;padding-left:14px;border-left:3px solid var(--edge)}
+.contrast p {font-size:15px;line-height:1.65;color:#45544c}
+.contrast b {color:var(--accent)}
+.row-detail summary {width:fit-content;gap:5px;font-size:13px;padding:7px 0 0}
+.row-detail small {display:block;margin-top:6px;font-size:14px}
+.breakdown .row-detail[open] {margin-bottom:6px}
+.alt div,.question {text-wrap:balance}
+@media(min-width:761px) and (max-height:830px){
+ .quiz-wrap {margin:22px auto 28px}
+ .paper {padding:22px 37px}
+ .hint {margin:8px 0 14px}
+ .question {margin:12px 0 18px}
+ .quiz-nav {margin-top:18px}
+ .local-tip {margin-top:16px}
+}
+@media(max-width:520px) {
+ .level {font-size:clamp(11px,3.4vw,14px)}
+ .alt {font-size:clamp(14.5px,4vw,16px)}
+}
+@media print {
+ .contrast {margin:4px 0;gap:2px}
+ .contrast p {font-size:11px;line-height:1.4}
+}
+
+
+.summary {display:block;text-wrap:balance}
+.summary span {white-space:nowrap}
+.summary span+span::before {content:' · ';white-space:pre}
+.distribution {color:var(--muted);font-size:14px;margin:-6px 0 10px;line-height:1.65}
+@media(max-width:440px) {
+  .summary {font-size:15px}
+  .summary span {display:inline-block;margin:0 5px;line-height:1.6}
+  .summary span+span::before {content:none}
+  .distribution {font-size:13px}
+}
+@media print {
+  .distribution {font-size:11px;margin:4px 0 0}
+  .breakdown .reflection {margin-top:5px}
+  .breakdown .reflection svg {margin-top:0}
+  .breakdown .reflection span {align-self:center}
+}
+
+
+.size-choice {display:inline-flex;align-items:center;position:relative;gap:6px;cursor:pointer;white-space:nowrap;color:var(--deep)}
+.size-choice select {font:inherit;font-weight:630;color:inherit;appearance:none;background:transparent;border:none;border-bottom:1px dashed #a4cbbb;border-radius:0;cursor:pointer;padding:3px 19px 3px 0;outline-offset:2px;min-width:0}
+.size-choice select:focus-visible {outline:2px solid var(--green)}
+.size-choice svg:last-child {position:absolute;right:0;pointer-events:none}
+.metadata>* {white-space:nowrap}
+.previous {display:flex;align-items:center;justify-content:center;gap:10px;font-size:14px;padding:12px 16px;margin-top:14px;background:#eef6e9;border-radius:15px;color:var(--deep);flex-wrap:wrap}
+.previous button {white-space:nowrap}
+.report-intro {margin-bottom:24px}
+.comparison,.extension {border-radius:18px;border:1px solid var(--line);padding:0 24px;color:var(--ink);background:#fff}
+.comparison table {width:100%;border-collapse:collapse;text-align:left;font-size:15px}
+.comparison th,.comparison td {padding:10px 0;border-top:1px solid var(--line)}
+.comparison td:last-child {color:var(--deep);font-weight:600}
+.comparison p,.extension p {margin:6px 0 0;font-size:14px;color:var(--muted)}
+.extension {padding:20px 22px;display:flex;align-items:center;gap:14px;justify-content:space-between}
+.extension button {padding:0 16px;font-size:15px;min-height:43px}
+@media(max-width:760px) {
+ .size-choice {gap:4px}
+ .size-choice select {padding-right:15px}
+ .size-choice svg:last-child {width:13px}
+ .metadata {gap:clamp(5px,2.2vw,14px)}
+ .progress-head {font-size:13px}
+ .comparison,.extension {padding-inline:14px}
+ .comparison summary {font-size:15px}
+ .comparison table {font-size:14px}
+ .extension {align-items:flex-start;flex-direction:column}
+ .extension button {align-self:stretch}
+}
+@media(min-width:381px) and (max-width:420px) {
+ .brand span {font-size:15px}
+ .brand {font-size:21px;gap:5px}
+ .brand img {width:34px}
+ .topbar {gap:11px}
+}
+@media(max-width:360px) {
+ .metadata {gap:5px;font-size:11px}
+ .metadata i {display:none}
+ .metadata {justify-content:space-between}
+ .progress-head {font-size:12px}
+ .comparison table,.comparison p {font-size:12px}
+}
+@media print {
+ .comparison,.extension,.previous {display:none!important}
+ .report-intro {margin-bottom:8px}
+}
+
+
+</style>
+</head>
+<body>
+  <header id="header"></header>
+  <main id="main" tabindex="-1"></main>
+  <footer id="footer"></footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="notice" role="status"></div>
+  <noscript>请使用开启了 JavaScript 的浏览器，以便在本机答题和计分。</noscript>
+  <script>
+// key 是选项 A 所对应的偏好。B 对应同一组的另一端。
+const ITEMS = [
+  {
+    "id": "EI1",
+    "q": "忙了一天，晚上出去散散步。哪种方式更能让你恢复精神？",
+    "a": "约个聊得来的朋友，边走边聊",
+    "b": "一个人走走，享受独处的时间",
+    "hint": "朋友正好有空，路线也一样。你更享受和人聊天，还是自己独处？只考虑哪种方式更能让你恢复精力。",
+    "key": "E"
+  },
+  {
+    "id": "SN2",
+    "q": "朋友要教你玩一个新游戏。你希望他从哪里讲起？",
+    "a": "拿一局做例子，演示每一步怎么玩",
+    "b": "先讲整局的目标和大致玩法",
+    "hint": "两部分最后都会讲到。你想先看一局具体怎么玩，还是先了解游戏的整体规则？",
+    "key": "S"
+  },
+  {
+    "id": "JP1",
+    "q": "周六一整天都归你安排。到了周五晚上，你更想怎么做？",
+    "a": "等明天睡醒，想做什么再决定",
+    "b": "先定好明天主要做哪几件事",
+    "hint": "假设没有必须完成的事。睡醒再决定和提前想好，哪种让你更放松？",
+    "key": "P"
+  },
+  {
+    "id": "TF4",
+    "q": "几个人一起做饭，由你分工。两种分法都能按时开饭，你更愿意怎么分？",
+    "a": "让每个人做自己最想做的事",
+    "b": "让每个人做自己最拿手的事",
+    "hint": "比如有人今天想试试掌勺，但最拿手的是切菜。分工时，你会先考虑个人意愿，还是熟练程度？",
+    "key": "F"
+  },
+  {
+    "id": "TF1",
+    "q": "朋友租房，一套离公司近但贵，另一套远些但便宜。你会先和他聊什么？",
+    "a": "省下的通勤时间值不值多付的房租",
+    "b": "哪套房更符合他想要的生活",
+    "hint": "假设两套他都租得起。你会从比较得失谈起，还是先问他最看重怎样的生活？",
+    "key": "T"
+  },
+  {
+    "id": "JP3",
+    "q": "家里有几个地方要打扫，先从哪儿开始都行。你通常怎么做？",
+    "a": "先想好打扫顺序，再按顺序做",
+    "b": "先收拾一处，做完再看接下来收拾哪儿",
+    "hint": "假设今天都能收拾完。你更习惯一开始就排好顺序，还是边做边决定下一步？",
+    "key": "J"
+  },
+  {
+    "id": "EI2",
+    "q": "你冒出一个新点子，还没想得很清楚。你更习惯怎么把它理顺？",
+    "a": "先自己琢磨，想清楚再聊",
+    "b": "找人聊聊，边说边想",
+    "hint": "最后都可以跟别人聊。你通常在开口前就能把想法理顺，还是讲着讲着才想清楚？",
+    "key": "I"
+  },
+  {
+    "id": "SN7",
+    "q": "看到一幅海边小屋的画，你的注意力更容易被什么吸引？",
+    "a": "画面引出的联想，比如屋里会住着什么人",
+    "b": "画面里的细节，比如海浪是什么形状",
+    "hint": "不用懂画。你更容易顺着画面想到没画出来的部分，还是留意画上看得见的东西？",
+    "key": "N"
+  },
+  {
+    "id": "JP2",
+    "q": "和朋友约好下周见面吃饭，附近的餐厅都不用排队。你更希望怎么选店？",
+    "a": "见面时看看大家想吃什么再选店",
+    "b": "约时间的时候就把餐厅一起定好",
+    "hint": "朋友两种都愿意，也不用订位。想想你喜欢多早把这件事定下来。",
+    "key": "P"
+  },
+  {
+    "id": "SN1",
+    "q": "朋友刚从一个你没去过的地方回来。你更想先听他讲什么？",
+    "a": "一路下来，那个地方给他的整体印象",
+    "b": "沿途具体看到了什么、遇到了什么",
+    "hint": "比如，你更想先听他觉得整座城市什么样，还是先听某条街上有哪些小店？",
+    "key": "N"
+  },
+  {
+    "id": "TF2",
+    "q": "大家轮流打扫楼道。有人最近特别忙，想少排一次班。你会先考虑什么？",
+    "a": "这次怎么调班，能顾及大家各自的难处",
+    "b": "哪些情况能少排，换谁都用同一个标准",
+    "hint": "两种做法都可以同意调班。你会先了解这几个人的处境，还是先想一条大家通用的规则？",
+    "key": "F"
+  },
+  {
+    "id": "EI6",
+    "q": "看完一部很喜欢的电影，你还沉浸在故事里。接下来怎样回味更过瘾？",
+    "a": "和看过这部电影的朋友聊聊感受",
+    "b": "自己慢慢回想那些打动我的地方",
+    "hint": "假设身边正好有个也喜欢这部电影的人。你更享受互相分享，还是独自回味？",
+    "key": "E"
+  },
+  {
+    "id": "SN4",
+    "q": "有人向你介绍一种新工具。哪部分内容更能勾起你的兴趣？",
+    "a": "别人已经用它做成了哪些事",
+    "b": "它还可能用在哪些新地方",
+    "hint": "比如听人介绍一款新软件。你是更想看已有的用法，还是更想聊聊可以试试的新用法？",
+    "key": "S"
+  },
+  {
+    "id": "EI5",
+    "q": "一个人自在地过了大半天，还有几个小时空闲。你更期待哪种安排？",
+    "a": "继续独处，做点自己喜欢的事",
+    "b": "约个朋友，一起做点喜欢的事",
+    "hint": "假设做的是同一件事。想想继续自己待着和找人一起玩，哪种安排更让你提得起兴致？",
+    "key": "I"
+  },
+  {
+    "id": "JP8",
+    "q": "去看展的路上遇到有趣的市集，回程也会经过。时间充足，你想先去哪儿？",
+    "a": "按原计划先看展，回来再逛市集",
+    "b": "趁现在有兴致先逛市集，晚点再看展",
+    "hint": "市集和展览都开到晚上。碰到有意思的新选择时，你喜欢照原计划走，还是马上调整顺序？",
+    "key": "J"
+  },
+  {
+    "id": "TF6",
+    "q": "你有一笔钱想捐出去，两个公益项目都很可靠。哪一点更能帮你做决定？",
+    "a": "同样一笔钱，哪个项目能帮助更多人",
+    "b": "哪个项目支持的人群让我更牵挂",
+    "hint": "两边都能帮到人。你会优先比较受益人数，还是优先支持自己最关心的群体？",
+    "key": "T"
+  },
+  {
+    "id": "EI8",
+    "q": "有件小事让你有点烦，又说不上来为什么。你通常怎么弄清自己的感受？",
+    "a": "跟信得过的人说说，边讲边理清心情",
+    "b": "自己静一静，想想哪里让我不舒服",
+    "hint": "对方很可靠，也不需要给建议。你会边说边弄明白自己的心情，还是自己想一想更容易理清？",
+    "key": "E"
+  },
+  {
+    "id": "TF3",
+    "q": "两位朋友因为聚会临时改时间吵了起来。你想劝和，会先问什么？",
+    "a": "原来怎么约的，后来哪一步出了岔子",
+    "b": "这次改时间，两个人各自最介意什么",
+    "hint": "两边的情况你都会了解。想想你会先理清事情的来龙去脉，还是先了解双方各自的感受？",
+    "key": "T"
+  },
+  {
+    "id": "SN5",
+    "q": "朋友讲了几次找房子的经历。听着听着，你更容易注意到什么？",
+    "a": "每次看的房子各自是什么样子",
+    "b": "这几次看房的经历有哪些共同点",
+    "hint": "朋友只是闲聊。你更容易注意到每套房子的细节，还是把几次看房的经历联系起来？",
+    "key": "S"
+  },
+  {
+    "id": "JP7",
+    "q": "下周你每晚都有空，想选三个晚上锻炼。哪种安排让你更舒服？",
+    "a": "具体哪三晚练，看每天的状态再定",
+    "b": "提前挑好三个晚上，到时候就练",
+    "hint": "假设两种方法都能练够三次。你喜欢每天都能按状态选择，还是更喜欢有固定日期？",
+    "key": "P"
+  },
+  {
+    "id": "JP5",
+    "q": "晚饭后出门散步，附近几条路你都熟。你通常怎么选路线？",
+    "a": "出门前就想好今天绕哪一圈",
+    "b": "走到路口再看当时想往哪边走",
+    "hint": "几条路走起来都很方便。你喜欢带着一条路线出门，还是一路随兴走？",
+    "key": "J"
+  },
+  {
+    "id": "EI3",
+    "q": "和几个好朋友聊了两小时，大家都很尽兴。散场时你更想做什么？",
+    "a": "带着好心情，自己安静待一会儿",
+    "b": "趁着兴致还高，再找人聊一会儿",
+    "hint": "时间还早，也没有别的安排。聊得尽兴之后，你更想独处一阵，还是接着跟人聊天？",
+    "key": "I"
+  },
+  {
+    "id": "TF7",
+    "q": "两位朋友都想带大家排练一个小节目。你推荐人选时会先考虑什么？",
+    "a": "谁的排练办法更能把节目练好",
+    "b": "谁带队更能让大家享受排练的过程",
+    "hint": "假设两人都有时间，也都能胜任。你会先看排练的效果，还是先想大家排练时的感受？",
+    "key": "T"
+  },
+  {
+    "id": "SN6",
+    "q": "你常用一个省时间的小窍门，朋友想学。你习惯怎么讲？",
+    "a": "先讲它为什么能省时间",
+    "b": "拿上次用到它的事举个例子",
+    "hint": "比如整理衣柜时，你会先解释这样摆为什么好找，还是先示范衣服怎么摆？",
+    "key": "N"
+  },
+  {
+    "id": "TF10",
+    "q": "朋友决定换工作，你起初不太赞同。听到哪一点，你更容易理解他的决定？",
+    "a": "他讲清了这份新工作对他个人有什么意义",
+    "b": "他讲清了换工作能解决目前的哪些问题",
+    "hint": "假设新旧工作收入相近。你觉得“这事对我很重要”和“这能解决我的问题”，哪种理由更有说服力？",
+    "key": "F"
+  },
+  {
+    "id": "SN8",
+    "q": "想重新布置家里的一个角落，你通常从哪里找灵感？",
+    "a": "回想见过的布置，看哪些办法用得上",
+    "b": "想象这个角落还能变成什么样",
+    "hint": "先不考虑预算和动手难度。你通常从见过的实例出发，还是从脑海里的设想出发？",
+    "key": "S"
+  },
+  {
+    "id": "JP4",
+    "q": "你有一周时间准备三分钟的发言，题目自选。你想怎么开始？",
+    "a": "边看材料边找方向，晚些再定题目",
+    "b": "先把题目定下来，再专心找材料",
+    "hint": "两种做法都来得及。你喜欢先多看一看再决定，还是一开始就确定方向？",
+    "key": "P"
+  },
+  {
+    "id": "EI9",
+    "q": "聚会上有好几位聊得来的朋友。哪种聊天方式让你更尽兴？",
+    "a": "这边聊一会儿，那边也聊一会儿",
+    "b": "和其中一两个人坐下来慢慢聊",
+    "hint": "大家都很熟，也不用你招呼客人。想想你更享受跟不同的人聊，还是跟少数人聊得更久。",
+    "key": "E"
+  },
+  {
+    "id": "SN3",
+    "q": "读完一个喜欢的故事，过几天再想起它，先浮现的通常是什么？",
+    "a": "故事背后的意思，或它让我想到的其他事",
+    "b": "某个具体场景，或人物说过的一句话",
+    "hint": "不用考自己记住了多少。先浮现在脑海里的是故事引出的联想，还是故事里的某个片段？",
+    "key": "N"
+  },
+  {
+    "id": "JP6",
+    "q": "朋友两周后过生日，已有两种不错的庆祝方式。你更想怎么做？",
+    "a": "现在选定一个，接着商量具体怎么准备",
+    "b": "再留几天，看看大家还有没有别的点子",
+    "hint": "两种做法都来得及。已有可行方案时，你更愿意敲定一个，还是再给新想法留点时间？",
+    "key": "J"
+  },
+  {
+    "id": "EI7",
+    "q": "有空练习一项爱好时，哪种方式更让你有劲头？",
+    "a": "一个人静静地练，自己慢慢体会",
+    "b": "和同伴一起练，不时聊聊心得",
+    "hint": "比如练字或画画，假设两种方式进步一样快。你觉得独自练习更投入，还是和人一起练更有兴致？",
+    "key": "I"
+  },
+  {
+    "id": "TF8",
+    "q": "大家包车出游，有人只坐了半程。商量怎么分车费时，你会先做什么？",
+    "a": "问问大家觉得怎么分比较合适",
+    "b": "按每个人坐的路程，算出各自的份额",
+    "hint": "最后算出来的钱可能相同。想想你更愿意先问大家觉得怎样合适，还是先找个统一的算法。",
+    "key": "F"
+  },
+  {
+    "id": "EI4",
+    "q": "朋友们在商量周末去哪儿玩，问你有什么想法。你通常会怎么说？",
+    "a": "把刚想到的地方说出来，边聊边想",
+    "b": "先在心里想一想，再说出自己的想法",
+    "hint": "不用当场定去哪儿。回想一下，你通常会把思考过程说出来，还是在心里想过再开口？",
+    "key": "E"
+  },
+  {
+    "id": "JP9",
+    "q": "你打算出门买菜。通常你会在什么时候决定晚饭做什么？",
+    "a": "到了店里，看看有什么好食材再决定",
+    "b": "出门前就想好，照着要做的菜买食材",
+    "hint": "假设常用的食材都买得到。你更喜欢到了现场再找灵感，还是心里先有个菜单？",
+    "key": "P"
+  },
+  {
+    "id": "TF9",
+    "q": "小区有一笔钱，只够改善一处公共设施。你会优先了解什么？",
+    "a": "改哪一处能让更多人用起来方便",
+    "b": "哪一处给居民带来的困扰更深",
+    "hint": "比如修路灯或换长椅。你会先比较有多少人受益，还是先听居民说各自的难处？",
+    "key": "T"
+  },
+  {
+    "id": "SN9",
+    "q": "常走的那条街新开了几家店。路过时，你更容易留意什么？",
+    "a": "这条街正在变成什么样的地方",
+    "b": "各家店卖些什么，店面是什么样",
+    "hint": "比如看到几家小餐馆，你会先想到这里可能要变成美食街了，还是先看各家的菜单？",
+    "key": "N"
+  },
+  {
+    "id": "JP10",
+    "q": "你想把选好的照片做成一本相册。你会怎么安排这些照片？",
+    "a": "先定好相册分几部分，再往每部分放照片",
+    "b": "先放几张喜欢的照片，边排边决定怎么分组",
+    "hint": "纸质相册和手机相册都可以。你习惯先把框架定好，还是在动手的过程中逐渐定下来？",
+    "key": "J"
+  },
+  {
+    "id": "TF5",
+    "q": "朋友想在群里提议把聚会改到周日，请你看看他写的话。你会先看什么？",
+    "a": "原本想周六来的人读了会怎么想",
+    "b": "改到周日的理由是否站得住脚",
+    "hint": "你会先想这段话有没有顾及其他人的感受，还是先看改期的理由有没有说服力？",
+    "key": "F"
+  },
+  {
+    "id": "SN10",
+    "q": "听说手机要更新系统了，你会先问什么？",
+    "a": "这次具体改了哪些功能",
+    "b": "这些变化以后能带来哪些新用法",
+    "hint": "比如相册能自动认出照片里的物品。你先想了解它能认出什么，还是想到以后能用它做什么？",
+    "key": "S"
+  },
+  {
+    "id": "EI10",
+    "q": "你想把一段有趣的经历讲给大家听。怎么准备更容易理清讲述的顺序？",
+    "a": "自己在脑海里过一遍，想好怎么讲",
+    "b": "找个熟人试着讲一遍，边讲边调整",
+    "hint": "假设听众都是熟人，你也很放松。准备时，你更习惯在心里打个草稿，还是说给人听？",
+    "key": "I"
+  },
+  {
+    "id": "JP11",
+    "q": "约好的活动临时取消，你空出了半天。怎样安排更自在？",
+    "a": "很快想好接下来做什么",
+    "b": "先空着，到时候想做什么都行",
+    "hint": "假设活动取消没有造成损失。你更喜欢尽快有个新安排，还是让这半天先空着？",
+    "key": "J"
+  },
+  {
+    "id": "TF11",
+    "q": "两门喜欢的兴趣课时间冲突，只能选一门。你更看重什么？",
+    "a": "这件事对我有特别的意义",
+    "b": "学到的本领在生活中经常用得上",
+    "hint": "学费和课时相同。你更看重这件事对自己的意义，还是学完能派上多少用场？",
+    "key": "F"
+  },
+  {
+    "id": "SN11",
+    "q": "朋友在讲蜜蜂怎样分工，你更想听他接着讲什么？",
+    "a": "一只工蜂从早到晚都做些什么",
+    "b": "蜂群分工和人们合作有哪些相似之处",
+    "hint": "你想继续了解蜜蜂每天具体做什么，还是想把蜜蜂的分工和熟悉的事情联系起来？",
+    "key": "S"
+  },
+  {
+    "id": "EI11",
+    "q": "第一次参加兴趣小组，大家都很友好。你通常怎样加入聊天？",
+    "a": "先听听大家在聊什么，再接话",
+    "b": "主动找身边的人聊起来",
+    "hint": "假设你和大家说话都很自在。你习惯先听一会儿，还是自己先开个话题？",
+    "key": "I"
+  },
+  {
+    "id": "TF12",
+    "q": "家里人对要不要养猫意见不同。做决定前，你想先弄清什么？",
+    "a": "家里有没有足够的时间和地方照顾猫",
+    "b": "家里每个人对养猫有什么期待或顾虑",
+    "hint": "最后养不养都可以。你会先看家里是否具备条件，还是先听听每个人的心里话？",
+    "key": "T"
+  },
+  {
+    "id": "JP12",
+    "q": "几个人一起布置房间，你喜欢怎么配合？",
+    "a": "大家一起动手，哪里需要人就去哪里",
+    "b": "先分好各自负责哪一块，再动手",
+    "hint": "两种配合都很顺利。你喜欢边做边换手，还是先分清每个人做什么？",
+    "key": "P"
+  },
+  {
+    "id": "EI12",
+    "q": "独自坐在熟悉的公园里休息，你通常会注意到什么？",
+    "a": "周围的人在做什么，附近有什么动静",
+    "b": "脑海里浮现的往事或新想法",
+    "hint": "没有要紧事时，你更容易被身边的事吸引，还是沉浸在自己的思绪里？",
+    "key": "E"
+  },
+  {
+    "id": "SN12",
+    "q": "给桌上的新台灯找个合适的位置，你更习惯从哪一步开始？",
+    "a": "先想象摆在不同位置，光会照到哪儿",
+    "b": "把灯挪到几个位置，开灯看看效果",
+    "hint": "灯很轻，挪起来很方便。你更习惯先在脑海里想象，还是先亲手试试？",
+    "key": "N"
+  },
+  {
+    "id": "JP13",
+    "q": "你给周末的聚会选好了一份歌单。接下来你更想怎么做？",
+    "a": "先留着这一版，聚会前随时可以换歌",
+    "b": "把歌单定下来，这件事就算办完了",
+    "hint": "歌已经够用，也都合适。你喜欢继续留着修改的余地，还是把这件事定下来？",
+    "key": "P"
+  },
+  {
+    "id": "SN13",
+    "q": "看一张老车站的照片，你更想了解什么？",
+    "a": "铁路开通后，这座城市发生了哪些变化",
+    "b": "当年人们怎么买票、上车",
+    "hint": "你会先想车站和城市发展有什么联系，还是想看看当年乘车的具体过程？",
+    "key": "N"
+  },
+  {
+    "id": "TF13",
+    "q": "朋友约你聚餐，你去不了。写回复时，你会在哪件事上多花点心思？",
+    "a": "把去不了的原因讲清楚",
+    "b": "让朋友感受到我很珍惜这份邀请",
+    "hint": "两件事你都会提。发出去之前，你会多看一眼理由有没有说清，还是语气有没有传达心意？",
+    "key": "T"
+  },
+  {
+    "id": "EI13",
+    "q": "和几个要好的朋友一起坐长途车，哪种相处方式让你更舒服？",
+    "a": "聊上一阵后，大家各自安静一会儿",
+    "b": "一路有说有笑，话题一个接一个",
+    "hint": "大家都不困，也不介意冷场。你喜欢中间有段安静的时间，还是一路都有人互动？",
+    "key": "I"
+  },
+  {
+    "id": "SN14",
+    "q": "想知道怎样让一杯热水快点凉下来，你会先看哪段视频？",
+    "a": "几种办法分别试一遍，看各要多久",
+    "b": "讲讲水怎么散热，为什么有的办法更快",
+    "hint": "两段都能帮你找到办法。你想先看实际试出来的结果，还是先弄懂背后的道理？",
+    "key": "S"
+  },
+  {
+    "id": "EI14",
+    "q": "和熟悉的朋友玩猜词游戏，哪种玩法更让你尽兴？",
+    "a": "好几个人围在一起，轮流出题猜词",
+    "b": "和一位朋友玩，两人轮流出题猜词",
+    "hint": "假设规则和难度一样。只想想你更享受一群人一起玩，还是两个人玩。",
+    "key": "E"
+  },
+  {
+    "id": "JP14",
+    "q": "每周参加一次画画课，你更喜欢老师怎样带大家练习？",
+    "a": "每次按一套熟悉的步骤来练",
+    "b": "看当天要画什么，随时调整练法",
+    "hint": "老师一样，进步也一样。你喜欢有个固定的流程，还是跟着当天的内容灵活变化？",
+    "key": "J"
+  },
+  {
+    "id": "TF14",
+    "q": "朋友写了篇旅行随笔，请你帮忙修改。你想先看什么？",
+    "a": "有没有写出他当时的真实感受",
+    "b": "有没有交代清楚事情的前因后果",
+    "hint": "比如他写到中途改了路线。你会先看读者能否体会他的心情，还是能否弄懂他改路线的原因？",
+    "key": "F"
+  }
+];
+
+</script>
+  <script>
+const paths = {
+  arrow:'M4 12h16m-6-6 6 6-6 6',
+  back:'M20 12H4m6-6-6 6 6 6',
+  diagonal:'M5 19 18 6M6 6h12v12',
+  swap:'M3 8h17l-4-4m5 12H4l4 4',
+  down:'m6 9 6 6 6-6',
+  close:'M6 6l12 12M6 18 18 6',
+  history:'M3 4v5h5M3 9a9 9 0 1 1 .7 8M12 7v5l3.5 2',
+  clock:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 0 1 19 0ZM12 6.5V12l3.5 2',
+  page:'M17 4h1.4A1.6 1.6 0 0 1 20 5.6v14a1.6 1.6 0 0 1-1.6 1.6H5.6A1.6 1.6 0 0 1 4 19.6v-14A1.6 1.6 0 0 1 5.6 4H7m2-2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1ZM8 11h8m-8 5h6',
+  shield:'M12 2Q9 4 4 5v5q0 8 8 12 8-4 8-12V5q-5-1-8-3ZM8.5 11.5l2.5 2.6 5-5.1',
+  eye:'M1.5 12q4.2-7 10.5-7t10.5 7q-4.2 7-10.5 7T1.5 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+  bulb:'M9 17c0-4-4-4.3-4-9a7 7 0 1 1 14 0c0 4.7-4 5-4 9zM9.5 21h5',
+  book:'M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15',
+  grid:'M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z',
+  check:'m4 12 5 5L20 6',
+  menu:'M3 6h18M3 12h18M3 18h18',
+  trash:'M3 6h18M9 6V3h6v3m4 0-1.5 15h-11L5 6m5 4v7m4-7v7',
+  skip:'M6 5l10 7-10 7ZM19 5v14',
+  print:'M6 8V3h12v5M6 17H2V9h20v8h-4M6 14h12v7H6ZM17 11.5h1',
+  help:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 0 1 19 0ZM9 9a3 3 0 1 1 4.3 2.7Q12 12.3 12 14m0 3v.1'
+}
+function icon(id, size=20){
+  return `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[id]}"/></svg>`
+}
+const rays=`<svg class="rays" aria-hidden="true" viewBox="0 0 45 44" fill="none" stroke="#f5a331" stroke-linecap="round" stroke-width="5"><path d="M6 18 11 4m6 22L34 9M24 37l16-4"/></svg>`
+const swoosh=`<svg class="swoosh" aria-hidden="true" viewBox="0 0 204 18" fill="#ffcb58" preserveAspectRatio="none"><path d="M4 11C52 -3 162 -3 199 8Q207 11 200 15C145 9 76 10 4 17Q-3 15 4 11Z"/></svg>`
+const twinkles=`<svg class="spark" aria-hidden="true" width="40" height="34" viewBox="0 0 40 34" stroke="#233c32" stroke-width="1.6" stroke-linejoin="round"><path fill="#ffce55" d="M15 7Q16 19 26 20Q16 21 15 32Q14 21 4 20Q14 19 15 7Z"/><path fill="#8ad1b1" d="M30 2Q31 8 37 10Q31 11 30 17Q29 11 23 10Q29 9 30 2Z"/></svg>`
+
+// Small line drawings for the preference tabs, quiz and result key.
+function mascot(i){
+  const face=`<g fill="#202721" stroke="none"><ellipse cx="40.5" cy="47" rx="2.4" ry="3.2"/><ellipse cx="59.5" cy="47" rx="2.4" ry="3.2"/></g>
+   <path d="M45 53q5 7 10 0" stroke-width="2.7"/><path d="M33 52h4m26 0h4" stroke="#ef795e" stroke-width="3.5" opacity=".70"/>`
+  const bodies=[
+    `<g stroke="#fb8a28" stroke-width="7.5">${Array.from({length:10},(_,k)=>`<path transform="rotate(${k*36} 50 49)" d="M50 6v8"/>`).join('')}</g>
+    <path d="M23 50C23 13 77 15 77 48C77 84 23 83 23 50Z" fill="#ffa43e"/>${face}`,
+    `<path d="M48 29C29 -6 2 26 25 42C-8 48 10 84 37 66C29 101 74 95 63 66C93 83 103 42 72 43C103 21 58 -7 48 29Z" fill="#c2a1ed"/>${face}`,
+    `<path fill="#77bc77" d="M48 34Q43 9 18 13Q20 33 48 34Z"/><path fill="#8ed784" d="M48 34Q47 5 74 6Q77 27 48 34Z"/>
+     <path d="M48 35q-6-11-17-15m17 15q3-11 15-20" stroke-width="1.7"/><path d="M22 58C23 21 79 22 79 57C79 93 20 92 22 58Z" fill="#9cdb8d"/>
+     <g transform="translate(0 9)">${face}</g>`,
+    `<path d="M44 17Q51 3 57 18L64 34L83 36Q97 38 86 49L73 61L76 79Q78 93 65 86L50 77L34 86Q22 91 24 78L27 60L13 47Q4 36 18 35L36 33Z" fill="#ffcf43"/>${face}`
+  ]
+  const limbs=[
+   'M29 63Q25 73 15 72M71 63Q80 61 84 51M40 74 31 86M59 75 67 86',
+   'M21 58Q11 60 5 48M80 57Q92 56 95 46M42 80 36 92M61 79 68 91',
+   'M24 62Q12 60 9 50M76 61Q87 64 93 49M39 81 32 90M63 81 70 89',
+   'M21 55Q12 62 6 54M79 54Q89 60 94 49M41 77 37 91M59 76 64 90'
+  ]
+  return `<svg viewBox="0 0 100 100" class="mascot" aria-hidden="true" stroke="#202721" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <g transform="rotate(${[-11,10,-8,9][i]} 50 50)"><path d="${limbs[i]}"/>${bodies[i]}</g></svg>`
+}
+
+</script>
+  <script>
+const AXES = [
+  {id:'EI',title:'精力来源',names:['外向','内向'],ask:'你通常怎样恢复精力？',
+   detail:['与人互动、参与外面的活动时更有精神。遇到还没成形的想法，往往能边说边理清。','独处、回味经历时更容易恢复精神。遇到还没成形的想法，往往喜欢自己先想一会儿。'],
+   example:'和喜欢的朋友聊了一下午，大家都很开心。你想接着找人聊，还是想留点时间自己静一静？',
+   note:'两边都可以很健谈。想想哪种相处方式更能让你恢复精神。', 
+   reflect:['有个想法说不清时，试着找个熟人聊五分钟，也留点时间看看自己听完后的想法。','下次讨论前，试着先写下自己的想法，再和别人交换意见。']},
+  {id:'SN',title:'信息获取',names:['实感','直觉'],ask:'你会先注意到什么？',
+   detail:['通常先注意具体事实、细节和实际做法。理解新事物时，亲眼见过的例子尤其有用。','通常先注意事物之间的联系、整体规律和新的可能。理解新事物时，会想知道它和别的事有什么关联。'],
+   example:'听说附近要建一个公园，你先好奇里面有哪些设施，还是会想到它可能怎样改变周围的生活？',
+   note:'这里的“直觉”指从信息中看到联系和可能性。两边都能想象，也都能留意细节。',
+   reflect:['学新东西时，先找个完整示例试一遍，再用一句话概括背后的规律。','学新东西时，先画出各部分的关系，再用一个实际例子检验自己的理解。']},
+  {id:'TF',title:'决策方式',names:['思考','情感'],ask:'做决定时你先考虑什么？',
+   detail:['权衡选择时更习惯从利弊、因果或对每个人都适用的标准入手。','权衡选择时更习惯从个人重视的事、各自的处境或对关系的影响入手。'],
+   example:'朋友在两份工作之间犹豫。你会先陪他算时间和收入，还是先问他自己最看重哪种生活？',
+   note:'两边都会讲道理，也都能体谅人。重点在于做决定时先给哪类理由更多分量。',
+   reflect:['一起做决定时，列完利弊，再问问每个人最在乎什么。','一起做决定时，听完大家的顾虑，再试着找一条换谁都适用的标准。']},
+  {id:'JP',title:'生活方式',names:['判断','知觉'],ask:'你喜欢怎样安排生活？',
+   detail:['喜欢早些做出决定。事情有明确安排，知道下一步做什么，会让你觉得踏实。','喜欢保留选择的余地。等新情况出现后再决定下一步，会让你觉得自在。'],
+   example:'周末想去郊外转转。你更喜欢前一天定好路线，还是出发后看当天的兴致再选？',
+   note:'这里的“判断”和“知觉”说的是安排事情的方式。无论偏哪边，都可以准时完成任务。',
+   reflect:['安排周末时，先定最想做的一件事，再给临时冒出来的好点子留一段空白。','安排周末时，保留几种选择，和同行的人商量好最晚什么时候定下来。']}
+]
+const SAMPLE={q:'周末想去附近走走，几个地方都不用预约。你更喜欢怎样安排？',a:'前一天定好去处，第二天直接出发',b:'当天看看心情，再选最想去的地方',hint:'两种方式都不会耽误行程。想想提前定下来更让你踏实，还是保留选择更让你自在。'}
+const LEVELS=['明显偏 A','稍偏 A','差不多','稍偏 B','明显偏 B']
+const SKIP=5
+const TOTAL=ITEMS.length
+const SHORT=40
+const LENGTHS=[TOTAL,SHORT]
+const minValid=length=>Math.ceil(length/AXES.length*0.6)
+function evaluate(answers){
+  const minimum=minValid(answers.length)
+  const axes=AXES.map(axis=>{
+    const scores=[0,0], rows=[]
+    let neutral=0, skip=0
+    ITEMS.forEach((item,i)=>{
+      if(i>=answers.length || !item.id.startsWith(axis.id)) return
+      const v=answers[i]
+      let pole=null, weight=0
+      if(v===SKIP || v==null) skip++
+      else if(v===2) neutral++
+      else {
+        pole=v<2?axis.id.indexOf(item.key):1-axis.id.indexOf(item.key)
+        weight=Math.abs(v-2)
+        scores[pole]+=weight
+      }
+      rows.push({item,i,v,pole,weight})
+    })
+    const n=rows.length-skip, diff=scores[0]-scores[1]
+    const sparse=n<minimum, tied=!sparse && diff===0
+    const side=diff>0?0:1, near=!sparse && !tied && Math.abs(diff)<=2
+    const letter=sparse?'?':tied?'X':axis.id[side]
+    const position=n?50-25*diff/n:50
+    return {...axis,n,rows,neutral,skip,scores,diff,sparse,tied,near,side,letter,position,minimum}
+  })
+  return {axes, type:axes.map(d=>d.letter).join('')}
+}
+function resultTitle(d){
+  return d.sparse?'回答不足':d.tied?'两边持平':`${d.near?'略偏':'偏向'}${d.names[d.side]} ${d.letter}`
+}
+function description(d){
+  if(d.sparse) return `这组有 ${d.skip} 道题选了“无法判断”，可计分的回答少于 ${d.minimum} 道，暂时不判断方向。`
+  if(d.tied) return d.neutral===d.n?'这组可计分的题里，你每次都选了“差不多”。两种做法对你来说也许都很自然。':'这组题的两边得分一样。可以翻开下方的回答，看看你在什么情况下会换一种做法。'
+  if(d.near) return `两边只差 ${Math.abs(d.diff)} 分，一道题的选择就可能改变方向。两种描述都值得参考。`
+  return d.detail[d.side]
+}
+const SOURCES=[
+  ['Myers & Briggs Foundation','四组偏好各在问什么','The MBTI® Preferences','https://www.myersbriggs.org/my-mbti-personality-type/the-mbti-preferences/',
+    '按基金会对精力、信息、决策和日常安排的定义来划分题目。每个人都可以使用两种方式，题目关注哪种更自然。'],
+  ['Boateng 等，2018','为什么用日常情境和简短选项','Best Practices for Developing and Validating Scales for Health, Social, and Behavioral Research: A Primer','https://pmc.ncbi.nlm.nih.gov/articles/PMC6004510/',
+    '量表开发指南建议措辞简单、含义明确，并通过访谈和试测检查理解偏差。这套中文题目完成了文字审校，仍需真实用户访谈和样本验证。'],
+  ['Clark 与 Watson，2019','多答一些题会更准吗？','Constructing Validity: New Developments in Creating Objective Measuring Instruments','https://pmc.ncbi.nlm.nih.gov/articles/PMC6754793/',
+    '把同一个问题反复问，可能让答案看起来更一致，却遗漏偏好的其他方面。56 题版每组补了 4 个情境，例如从“喜欢提前多久安排”扩展到“临时变化后喜欢怎么做”。增加题目能否改善测量，还需要实测。'],
+  ['McCrae 与 Costa，1989','为什么不把人分成截然相反的两类','Reinterpreting the Myers-Briggs Type Indicator from the Perspective of the Five-Factor Model of Personality','https://pubmed.ncbi.nlm.nih.gov/2709300/',
+    '这项研究发现，受测者的回答更适合用四个相对独立的维度来理解。研究没有支持人群天然分成界限分明的类型。'],
+  ['Harvey 与 Murry，1994','为什么还要看分差','Scoring the Myers-Briggs Type Indicator: Empirical Comparison of Preference Score Versus Latent-Trait Methods','https://doi.org/10.1207/s15327752jpa6201_11',
+    '该研究发现，把连续偏好分数简化成两类会丢失信息。这里用刻度标出回答的位置，分数接近时提醒你同时参考两边。'],
+  ['Erford 等，2025','正式量表的研究能说明什么','A 25-Year Review and Psychometric Synthesis of the Myers–Briggs Type Indicator (MBTI) – Form M','https://doi.org/10.1002/jcad.70006',
+    '这篇综述汇总了 193 项使用英文 MBTI Form M 的研究，报告了较好的内部一致性。结论针对该版本，无法证明本页原创中文题目的准确性。']
+]
+
+</script>
+  <script>
+'use strict'
+
+function transferMarkup() {
+  return `<section aria-label="离线迁移">
+    <h3>迁移测试记录</h3>
+    <p>可以从原文件导出 JSON，再到这里导入。记录在本机处理，不会上传。文件含逐题作答，请妥善保管。</p>
+    <div class="dialog-actions">
+      <button type="button" class="link" data-transfer="export" ${!draft && !records.length ? 'disabled' : ''}>导出记录</button>
+      <button type="button" class="secondary" data-transfer="import">导入记录</button>
+      <input type="file" accept=".json,application/json" data-transfer="file" hidden aria-label="选择记录文件">
+    </div>
+    <p role="status" data-transfer-message></p>
+  </section>`
+}
+
+function initTransfer() {
+  if (initTransfer.ready) return
+  initTransfer.ready = true
+  const version = 'budquiry-mbti-v1'
+  const limit = 5
+  let pendingImport = null
+
+  // Keep preferences and any future app-only properties out of portable files.
+  function snapshot() {
+    return {
+      version,
+      draft: draft ? { at: draft.at, answers: draft.answers.slice() } : null,
+      records: records.map(r => ({ time: r.time, answers: r.answers.slice() }))
+    }
+  }
+
+  function fields(value, names) {
+    return value !== null && typeof value === 'object' && !Array.isArray(value) &&
+      Object.keys(value).length === names.length &&
+      names.every(name => Object.prototype.hasOwnProperty.call(value, name))
+  }
+
+  function validFile(data) {
+    const answers = (a, partial) => Array.isArray(a) && (a.length === 40 || a.length === 56) &&
+      a.every(v => (partial && v === null) || (Number.isInteger(v) && v >= 0 && v <= 5))
+    if (!fields(data, ['version', 'draft', 'records']) || data.version !== version ||
+        !Array.isArray(data.records) || data.records.length > limit) return false
+    const d = data.draft
+    if (d !== null && !(fields(d, ['at', 'answers']) && answers(d.answers, true) &&
+        Number.isInteger(d.at) && d.at >= 0 && d.at < d.answers.length)) return false
+    return data.records.every(r => fields(r, ['time', 'answers']) &&
+      Number.isSafeInteger(r.time) && r.time > 0 && r.time < 8640000000000000 && answers(r.answers, false))
+  }
+
+  function download() {
+    const data = snapshot()
+    if (!data.draft && !data.records.length) return
+    const blob = new Blob([JSON.stringify(data)], { type: 'application/json' })
+    const link = document.createElement('a')
+    link.href = URL.createObjectURL(blob)
+    link.download = '芽问岛-测试记录-' + new Date().toISOString().slice(0, 10) + '.json'
+    modal.append(link)
+    link.click()
+    link.remove()
+    setTimeout(() => URL.revokeObjectURL(link.href), 30000)
+  }
+
+  function preview(data) {
+    const newerFirst = (a, b) => b.time - a.time
+    const added = []
+    let repeated = 0, conflicts = 0, full = 0
+    // Retain every local report, filling only unused slots from newest to oldest.
+    // The same answers on another date can be a legitimate retest.
+    const seen = records.slice()
+    for (const r of data.records.slice().sort(newerFirst)) {
+      const sameTime = seen.filter(x => x.time === r.time)
+      if (sameTime.some(x => x.answers.join(',') === r.answers.join(','))) repeated++
+      else if (sameTime.length) conflicts++
+      else {
+        seen.push(r)
+        if (records.length + added.length < limit) added.push(r)
+        else full++
+      }
+    }
+    const incoming = !draft && data.draft
+    const info = [`保留本机的 ${records.length} 份报告，将新增 ${added.length} 份。`]
+    if (repeated) info.push(`跳过 ${repeated} 份重复报告。`)
+    if (conflicts) info.push(`另有 ${conflicts} 份报告时间相同但答案不同，保留先前的记录。`)
+    if (full) info.push(`最多保留 5 份报告，文件中较早的 ${full} 份无法加入。`)
+    if (incoming) {
+      const total = incoming.answers.length
+      const done = incoming.answers.filter(v => v !== null).length
+      info.push(`将恢复 ${total} 题版进度，已答 ${done} 题。`)
+    } else if (draft && data.draft) {
+      info.push('本机已有未完成的测试。保留当前进度，跳过文件中的进度。')
+    }
+    const change = !!incoming || added.length > 0
+    if (!change) info.push('没有可新增的记录，本机内容不变。')
+    if (change && !local) info.push('本机存储不可用，导入内容仅在当前页面保留。')
+    pendingImport = change ? { added, incoming } : null
+    dialog('导入预览', `<div data-transfer-preview></div>
+      <div class="dialog-actions">
+        <button type="button" class="link" data-transfer="back">${change ? '取消' : '返回我的记录'}</button>
+        ${change ? '<button type="button" class="primary" data-transfer="confirm">确认导入</button>' : ''}
+      </div>`)
+    const box = modal.querySelector('[data-transfer-preview]')
+    for (const line of info) {
+      const p = document.createElement('p')
+      p.textContent = line
+      box.append(p)
+    }
+  }
+
+  modal.addEventListener('change', async e => {
+    const input = e.target
+    if (!input.matches('input[data-transfer="file"]')) return
+    const file = input.files[0]
+    input.value = ''
+    if (!file) return
+    const message = modal.querySelector('[data-transfer-message]')
+    message.textContent = ''
+    const choose = modal.querySelector('[data-transfer="import"]')
+    choose.disabled = true
+    try {
+      if (file.size > 32768) throw new Error('size')
+      const data = JSON.parse(await file.text())
+      if (!validFile(data)) throw new Error('format')
+      if (modal.open && modal.contains(input) && !syncState()) preview(data)
+    } catch {
+      message.textContent = '文件无效，未更改记录。请选择由芽问岛导出的 JSON 文件。'
+    } finally {
+      choose.disabled = false
+    }
+  })
+
+  modal.addEventListener('close', () => { if (!modal.open) pendingImport = null })
+  modal.addEventListener('click', e => {
+    const button = e.target.closest('button[data-transfer]')
+    if (!button || button.disabled || syncState()) return
+    switch (button.dataset.transfer) {
+      case 'export':
+        download()
+        break
+      case 'import':
+        modal.querySelector('input[data-transfer="file"]').click()
+        break
+      case 'back':
+        pendingImport = null
+        recordsView()
+        break
+      case 'confirm': {
+        if (!pendingImport) return
+        const { incoming, added } = pendingImport
+        pendingImport = null
+        if (incoming && !draft) draft = incoming
+        records = [...records, ...added].sort((a, b) => b.time - a.time)
+        if (!save()) return
+        home()
+        notify(local ? '已导入，可在“我的记录”中查看。' : '已导入当前页面，关闭后记录可能丢失。')
+        break
+      }
+    }
+  })
+}
+
+</script>
+  <script>
+'use strict'
+const $=s=>document.querySelector(s)
+const main=$('#main'), modal=$('#modal')
+const STORE='budquiry-zh-v1'
+const LEGACY_ENTRY=false
+const validValue=v=>Number.isInteger(v)&&v>=0&&v<=SKIP
+const validAnswers=(a,draft)=>Array.isArray(a)&&LENGTHS.includes(a.length)&&a.every(v=>validValue(v)||(draft&&v===null))
+let preferred=TOTAL
+const quizSize=()=>draft?.answers.length||preferred
+const duration=size=>size===SHORT?'6–8':'8–11'
+let local=true, draft=null, records=[], autoNext=true, page='home', pending, lastState, noticeTime
+function loadState(text){
+  lastState=text
+  let raw
+  try{raw=JSON.parse(text||'{}')}catch{raw={}}
+  draft=null
+  records=[]
+  if(raw?.draft && validAnswers(raw.draft.answers,true)&&Number.isInteger(raw.draft.at)&&raw.draft.at>=0&&raw.draft.at<raw.draft.answers.length) draft=raw.draft
+  if(Array.isArray(raw?.records)) records=raw.records.filter(r=>validAnswers(r?.answers,false)&&Number.isSafeInteger(r.time)&&r.time>0&&r.time<8640000000000000).slice(0,5)
+  autoNext=raw?.autoNext!==false
+} 
+try{
+  loadState(localStorage.getItem(STORE))
+  localStorage.setItem(STORE+'-probe','1')
+  localStorage.removeItem(STORE+'-probe')
+}catch{local=false}
+// A second tab may have cleared the answers or continued this session.
+function syncState(){
+  if(!local)return false
+  let text
+  try{text=localStorage.getItem(STORE)}catch{local=false;return false}
+  if(text===lastState)return false
+  loadState(text)
+  home()
+  notify('已同步另一个页面更新的记录。')
+  return true
+}
+window.addEventListener('storage',e=>{if(!e.key||e.key===STORE)syncState()})
+window.addEventListener('pageshow',syncState)
+function save(){
+  if(syncState())return false
+  if(!local)return true
+  const text=JSON.stringify({draft,records,autoNext})
+  try{localStorage.setItem(STORE,text);lastState=text}
+  catch{local=false;notify('浏览器未能保存记录，请在关闭前保存结果。')}
+  return true
+}
+function notify(msg){
+  clearTimeout(noticeTime)
+  $('#notice').textContent=msg
+  noticeTime=setTimeout(()=>$('#notice').textContent='',3200)
+}
+function cancelStep(){clearTimeout(pending); pending=null}
+function dialog(title,body,kind=''){
+  cancelStep()
+  modal.className=kind
+  modal.innerHTML=`<div class="modal-top"><h2 id="modal-title">${title}</h2><button class="close" data-act="close" aria-label="关闭">${icon('close',23)}</button></div><div class="modal-body">${body}</div>`
+  if(!modal.open) modal.showModal()
+  modal.scrollTop=0
+  modal.querySelector('.close').focus({preventScroll:true})
+}
+function layout(name,content,focus=true){
+  cancelStep()
+  if(modal.open)modal.close()
+  if(name==='quiz')main.setAttribute('aria-labelledby','question')
+  else main.removeAttribute('aria-labelledby')
+  page=name
+  document.body.dataset.page=name
+  document.title=({home:'MBTI 人格测试',quiz:'情境自测',result:'我的偏好报告'})[page]+' · 芽问岛 Budquiry'
+  const logo=`<button class="brand" data-act="home" aria-label="芽问岛首页"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTMzZjM2IiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8cGF0aCBkPSJNMjkuNSAyM1EyOSA5IDEyIDlRMTMgMjMgMjkuNSAyM1oiIGZpbGw9IiNhNGQ3N2YiLz4KICA8cGF0aCBkPSJNMjkuNSAyMlEyNyA1IDQ1IDNRNDYgMTkgMjkuNSAyMloiIGZpbGw9IiM3M2NhOTQiLz4KICA8cGF0aCBkPSJNMyAzOUM0IDI5IDEyIDIwIDI4IDIwQzQ0IDE5IDU0IDI5IDU2IDM5QzU4IDUwIDQ2IDUyIDMwIDUyQzEzIDUyIDEgNTAgMyAzOVoiIGZpbGw9IiM4YmQzYTkiLz4KICA8cGF0aCBkPSJNMTguNSAzNHYyLjVtMjItMi41djIuNSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPHBhdGggZD0iTTI1IDM3cTQuNSA2IDkgMCIvPgogIDxwYXRoIGQ9Ik0xMiA0MGg0bTI3IDBoNCIgc3Ryb2tlPSIjZmZmMWIxIiBzdHJva2Utd2lkdGg9IjMuNSIvPgo8L3N2Zz4NCg==" width="46" height="46" alt="">芽问岛<span>Budquiry</span></button>`
+  $('#header').innerHTML=`<div class="wrap topbar">${logo}
+    ${page==='quiz'?`<button class="pill" data-act="home">${icon('back',18)} 暂停测试</button>`:
+      `<nav aria-label="主导航">
+       <button data-act="home" ${page==='home'?'aria-current="page"':''}>人格测试</button>
+       <button data-act="sources">理论依据</button><button data-act="faq">常见问题</button>
+      </nav><button class="pill" data-act="records">${icon('history',18)}我的记录</button>
+      <button class="menu" data-act="menu" aria-label="打开菜单">${icon('menu',24)}</button>`}</div>`
+  main.innerHTML=content
+  $('#footer').innerHTML=page==='quiz'?'':`<div class="wrap foot"><span>芽问岛原创自测 · 非官方 MBTI® 量表，仅供自我探索</span><button data-act="sources">${icon('book',16)} 理论与计分依据</button></div>`
+  if(focus){window.scrollTo(0,0); main.focus({preventScroll:true})}
+}
+function startButton(){
+  return `<button class="primary" data-act="start">${draft?'继续测试':'开始测试'} ${icon('arrow',23)}</button>`
+}
+function lengthControl(){
+  if(draft)return `<span>${icon('page')}${quizSize()} 道情境题</span>`
+  return `<label class="size-choice">${icon('page')}<select id="length" aria-label="选择测试题量">${LENGTHS.map(n=>`<option value="${n}" ${preferred===n?'selected':''}>${n} 道情境题</option>`).join('')}</select>${icon('down',15)}</label>`
+}
+function home(focus=true){
+  layout('home',`<div class="wrap">
+    ${LEGACY_ENTRY?`<aside class="previous">这里保留了旧文件的本机记录。换到新文件时，可在“我的记录”里导出和导入。<button class="link" data-act="records">管理记录 ${icon('arrow',16)}</button></aside>`:''}
+    <section class="hero">
+      <div class="intro">
+        <h1><span>MBTI${swoosh}</span> 人格测试${rays}</h1>
+        <p>忙了一天，你更想找人聊聊，还是独自放空？<br>从熟悉的日常小事里，读懂自己的性格偏好。</p>
+        <div class="metadata">${lengthControl()}<i></i><span>${icon('clock')}<span id="duration">约 ${duration(quizSize())} 分钟</span></span><i></i><span>${icon('shield')}${local?'仅本机保存':'仅当前页面'}</span></div>
+        <div class="ctas">${startButton()}<button class="secondary" data-act="demo">${icon('eye',21)}先看例题</button></div>
+        ${draft?`<div class="resume">已答 ${answered()} / ${quizSize()} 题 <button class="link" data-act="restart">重新开始</button></div>`:''}
+      </div>
+      <img class="hero-art" src="assets/island.png" width="1536" height="1024" alt="一个人抱着笔记本坐在草地上，身边围着四位象征不同性格偏好的小伙伴">
+    </section>
+    <section class="dimensions" aria-label="偏好维度介绍">
+     <h2>${twinkles}从四个维度认识自己${twinkles}</h2>
+     <div class="tiles">${AXES.map((d,i)=>`<button data-act="axis" data-i="${i}" class="tile tone${i}">
+      <span class="tile-top">${mascot(i)}<span class="letters">${d.id[0]} <b>/</b> ${d.id[1]}</span>${icon('diagonal',19)}</span>
+      <strong>${d.title}</strong><span class="prompt">${d.ask}</span>
+      </button>`).join('')}</div>
+    </section></div>`,focus)
+}
+function axisInfo(i){
+  const d=AXES[i]
+  dialog(d.title,`<div class="scene tone${i}">${mascot(i)}<div><b>${d.ask}</b><p>${d.example}</p></div></div>
+    ${d.names.map((name,k)=>`<h3>${d.id[k]} · ${name}</h3><p>${d.detail[k]}</p>`).join('')}
+    <p class="spec">${icon('bulb')}${d.note}</p>
+    <div class="dialog-actions"><button class="link" data-act="axis" data-i="${(i+1)%4}">下一个维度 ${icon('arrow',17)}</button>${startButton()}</div>`)
+}
+function sources(){
+  dialog('理论与计分依据',`<p class="callout">这是一套参考 MBTI 四组偏好设计的中文自测。56 道情境题和计分规则均为本项目独立编写，尚未用真实样本检验信度与效度。结果只适合自我探索，请勿用于诊断或招聘筛选。</p>
+  <details class="accordion"><summary>这套测试怎么算分？${icon('down')}</summary>
+    <div class="rules"><p>40 题版每个维度有 10 题。56 题版保留前 40 题，每个维度再加 4 题。每种偏好排在 A 和 B 的次数相同。“明显偏”给对应的一边加 2 分，“稍偏”加 1 分，“差不多”两边都不加分，“无法判断”整题不计。</p>
+    <p>以一组 10 道可计分题为例，若 E 得 8 分，I 得 6 分，两边相差 2 分，就显示“略偏外向”。刻度以正中为起点，向得分高的一端移动半条刻度的 2 ÷ 20，即 10%。</p>
+    <p>刻度移动的比例等于两边分差除以可计分题数的两倍。它只描述你这次的回答，不代表人群排名或判断正确的概率。</p>
+    <p>分差为 1 或 2 分时标为“略偏”，同分用 X 占位。每组至少要有六成回答可计分，40 题版需 6 题，56 题版需 9 题。不足时用 ? 占位。以上是本站便于阅读的约定，未经常模校准，X 和 ? 都不属于 MBTI 字母。</p></div></details>
+    <h3 class="ref-heading">参考资料与使用方式</h3>
+    ${SOURCES.map(([who,title,full,url,summary])=>`<article class="ref"><small>${who}</small><h4>${title}</h4><p>${summary}</p><a target="_blank" rel="noopener noreferrer" href="${url}">${full} ${icon('diagonal',15)}</a></article>`).join('')}`,'wide')
+}
+function faq(){
+  const faqs=[
+   ['两种做法都像我，怎么选？','想一想最近半年，大多数时候你在没有硬性要求时会怎么做。偶尔两种都用、但其中一种更自然，可以选“稍偏”。如果几乎一样常见，就选“差不多”。'],
+   ['没经历过题里的事怎么办？','点开“这题在问什么”，把自己熟悉的类似经历代进去。如果还是没法判断，选“无法判断”，这一题不计分。'],
+   ['40 题和 56 题怎么选？','想先体验可以选 40 题。56 题版每个维度多问 4 个情境，比如在路上和熟人聊天、跟别人分工或临时改变计划。两个版本共用前 40 题。做过短版，可以从那份报告补答 16 题。'],
+   ['芽问岛是什么？','芽问岛 Budquiry 是这个独立自测项目的名字。它与其他测评网站、心理咨询机构及 MBTI 官方均无隶属或合作关系。'],
+   ['这套测试有多准？','这套题依据公开定义编写，还没经过足够样本的信度、效度和重测检验，无法给出准确率。不同环境可能让你的答案有变化，尤其当两边分数接近时。'],
+   ['为什么有的结果里有 X 或问号？','X 表示这个维度的两边得分相同，? 表示可计分的回答不足本组的六成（40 题版少于 6 题，56 题版少于 9 题）。它们只在本页用来表示暂时分不出方向。'],
+   ['答题记录存在哪里？','题目和计分在浏览器中运行，页面不会上传答案。浏览器允许时，在当前浏览器内保留上次进度和最近 5 次报告，包括逐题回答。可在“我的记录”清除。共用设备的其他使用者也可能看到记录。'],
+   ['中途离开能接着做吗？','浏览器允许本地存储时，可以点“暂停测试”，之后用相同浏览器和同一网址继续。更换网址或浏览器、清理数据或退出隐私窗口可能会丢失记录。']
+  ]
+  dialog('常见问题',faqs.map(([q,a],i)=>`<details class="accordion" ${i===0?'open':''}><summary>${q}${icon('down')}</summary><p>${a}</p></details>`).join('')+`<button class="link more" data-act="sources">${icon('book')} 查看理论与计分依据</button>`)
+}
+function recordsView(){
+  dialog('我的记录',`<p>${local?'进度和最近 5 次报告保存在当前浏览器中，包含逐题回答。':'当前环境无法持久保存记录。关闭页面后，作答可能会丢失。'}</p>
+    ${draft?`<button class="record" data-act="start"><span>继续上次的测试<small>已答 ${answered()} / ${quizSize()} 题</small></span>${icon('arrow')}</button>`:''}
+    ${records.map((r,i)=>`<button class="record" data-act="report" data-i="${i}"><span>${evaluate(r.answers).type}<small>${r.answers.length} 题版 · ${dateLabel(r.time)}</small></span>${icon('arrow')}</button>`).join('')}
+    ${!draft&&!records.length?`<div class="empty">${mascot(2)}<b>还没有测试记录</b>${startButton()}</div>`:`<button class="danger" data-act="erase">${icon('trash',17)}清除进度和全部记录</button>`}${transferMarkup()}`)
+}
+function dateLabel(t){
+  return new Date(t).toLocaleString('zh-CN',{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})
+}
+function askReset(erase){
+  dialog(erase?'清除全部记录？':'重新开始测试？',`<p>${erase?'当前浏览器内这个网址的进度和所有报告都将被删除，清除后无法恢复。':'这将放弃当前未完成的答题进度，已完成的报告会保留。'}</p>
+  <div class="dialog-actions"><button class="secondary" data-act="close">取消</button><button class="primary" data-act="${erase?'confirmErase':'confirmRestart'}">${erase?'确认清除':'重新开始'}</button></div>`)
+}
+function answered(){return draft.answers.filter(validValue).length}
+function choices(item,v,demo=false){
+  return `<div class="alternatives">${['a','b'].map(k=>`<div class="alt alt-${k}"><span>${k.toUpperCase()}</span><div>${item[k]}</div></div>`).join('')}</div>
+    <details class="hint"><summary>${icon('bulb',18)}这题在问什么？${icon('down',16)}</summary><p>${item.hint}</p></details>
+    <div class="chooser" role="group" aria-label="哪种做法更像你？">
+      ${LEVELS.map((label,k)=>`<button class="level level${k}" data-act="${demo?'try':'pick'}" data-i="${k}" aria-pressed="${k===v}"><span class="ring">${icon('check',18)}</span>${label}</button>`).join('')}
+    </div>
+    ${demo?'':`<div class="skip-wrap"><button class="skip" data-act="pick" data-i="${SKIP}" aria-pressed="${v===SKIP}">${icon(v===SKIP?'check':'help',16)}无法判断，这题不计分</button></div>`}`
+}
+function demo(){
+  dialog('试答一道例题',`<span class="demo-note">例题不计分，也不会保存</span>
+    <h3 class="question">${SAMPLE.q}</h3>${choices(SAMPLE,null,true)}
+    <div class="demo-feedback" role="status">选一项试试，看看这道题在了解你哪方面的偏好。</div>
+    <div class="dialog-actions"><button class="link" data-act="close">返回首页</button>${startButton()}</div>`,'wide demo')
+}
+function markPick(root,i){
+  const skip=root.querySelector('.skip')
+  if(skip)skip.querySelector('svg').outerHTML=icon(i===SKIP?'check':'help',16)
+  root.querySelectorAll('[data-act="pick"],[data-act="try"]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.i)===i))
+}
+function tryIt(i){
+  markPick(modal,i)
+  $('.demo-feedback').textContent=['你更喜欢提前定下安排。','你有点偏向提前安排，有时候也愿意临时决定。','两种方式对你来说差不多。','你有点偏向留到当天再定，有时候也会提前安排。','你更喜欢到时候再决定。'][i]+'这题只问你喜欢多早做决定，和守不守时无关。'
+}
+function start(){
+  if(!draft) draft={at:0,answers:Array(preferred).fill(null)}
+  quiz(draft.at)
+}
+function quiz(i){
+  cancelStep()
+  if(i<0||i>=quizSize()) return
+  draft.at=i
+  if(!save())return
+  const item=ITEMS[i], v=draft.answers[i]
+  layout('quiz',`<div class="quiz-wrap">
+    <div class="progress-head"><div><b>第 ${String(i+1).padStart(2,'0')} 题</b><span> / ${quizSize()}</span></div>
+      <button data-act="grid">${icon('grid',17)} 答题卡</button></div>
+    <progress max="${quizSize()}" value="${answered()}" aria-label="已答题数"></progress>
+    <article class="paper">
+      <div class="instruction">${mascot(Math.floor(i*AXES.length/quizSize()))}<span>想想最近半年，你通常更像哪一种？</span></div>
+      <h1 class="question" id="question">${item.q}</h1>
+      ${choices(item,v)}
+    </article>
+    <div class="quiz-nav"><button class="link" data-act="prev" ${i===0?'disabled':''}>${icon('back',18)}上一题</button>
+      <label class="switch"><input type="checkbox" id="auto" ${autoNext?'checked':''}><span></span>自动下一题</label>
+      <button class="primary" data-act="next" ${v===null?'disabled':''}>${nextLabel()} ${icon('arrow',19)}</button>
+    </div>
+    <p class="local-tip">${local?'进度自动保存在本机，可随时暂停。':'当前浏览器无法保存进度，请在关闭页面前完成测试。'}<span>按 1–5 选择，方向键切换题目。</span></p></div>`)
+}
+function nextLabel(){return answered()===quizSize()?'查看结果':draft.at===quizSize()-1?'补答漏题':'下一题'}
+function pick(i){
+  cancelStep()
+  const at=draft.at
+  draft.answers[at]=i
+  if(!save())return
+  markPick(main,i)
+  $('progress').value=answered()
+  const next=$('[data-act="next"]')
+  next.disabled=false
+  next.innerHTML=`${nextLabel()} ${icon('arrow',19)}`
+  if(autoNext&&answered()<quizSize()&&at<quizSize()-1){
+    pending=setTimeout(()=>{
+      if(page==='quiz'&&!modal.open&&draft.at===at) quiz(at+1)
+    },340)
+  }
+}
+function step(){
+  if(draft.answers[draft.at]===null)return
+  if(answered()===quizSize()){
+    const r={time:Date.now(),answers:draft.answers.slice()}
+    records=[r,...records].slice(0,5)
+    draft=null
+    if(!save())return
+    report(r)
+    return
+  }
+  quiz(draft.at===quizSize()-1?draft.answers.indexOf(null):draft.at+1)
+}
+function grid(){
+  dialog('答题卡',`<div class="legend"><span>已答 ${answered()}</span><span>未答 ${quizSize()-answered()}</span><span>无法判断 ${draft.answers.filter(v=>v===SKIP).length}</span></div>
+    <div class="numbers">${draft.answers.map((v,i)=>`<button data-act="goto" data-i="${i}" aria-label="第 ${i+1} 题，${v===null?'未答':v===SKIP?'无法判断':'已答'}" class="${v===null?'blank':v===SKIP?'skipped':'done'}" ${draft.at===i?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>
+    <p>点击题号可以回看或修改答案。黄色表示这题选了“无法判断”。</p>`)
+}
+function tallyLine(r,d){
+  const {item,i,v,pole,weight}=r
+  const p=weight?`${d.id[pole]} +${weight}`:v===SKIP?'不计分':'两边 +0'
+  return `<li><div class="review-q"><b>${i+1}.</b> ${item.q}</div>
+    <div class="review-a"><span>${weight?`${LEVELS[v]} · ${v<2?item.a:item.b}`:v===SKIP?'无法判断':'两边差不多'}</span><b>${p}</b></div>
+    <details class="row-detail"><summary>对照选项与解释${icon('down',15)}</summary><small>A　${item.a}<br>B　${item.b}<br>${item.hint}</small></details></li>`
+}
+function axisResult(d,i){
+  const {names,id,scores}=d
+  const note=d.tied||d.sparse||d.near?d.example:d.reflect[d.side]
+  const counts=[0,1].map(k=>d.rows.filter(r=>r.pole===k).length)
+  const distribution=[`${counts[0]} 题偏 ${id[0]}`, `${counts[1]} 题偏 ${id[1]}`,
+    d.neutral?`${d.neutral} 题差不多`:'', d.skip?`${d.skip} 题无法判断`:''].filter(Boolean).join(' · ')
+  return `<article class="breakdown tone${i}">
+    <div class="break-head">${mascot(i)}<h3>${d.title}</h3><b>${resultTitle(d)}</b></div>
+    <div class="axis-label"><span>${names[0]} ${id[0]}　${scores[0]} 分</span><span>${scores[1]} 分　${id[1]} ${names[1]}</span></div>
+    <div class="track">${d.sparse?'':`<i style="left:${d.position}%"></i>`}</div>
+    <div class="distribution">${distribution}</div>
+    <p>${description(d)}</p>
+    ${d.tied||d.near?'<div class="contrast">'+d.names.map((name,k)=>'<p><b>'+name+' '+d.id[k]+'</b>　'+d.detail[k]+'</p>').join('')+'</div>':''}
+    <div class="reflection">${icon('bulb',19)}<span>${note}</span></div>
+    <details class="accordion"><summary>查看这 ${d.rows.length} 道题的回答和得分${icon('down',18)}</summary><ul>${d.rows.map(row=>tallyLine(row,d)).join('')}</ul></details></article>`
+}
+function extendReport(index,replace=false){
+  const r=records[index]
+  if(!r||r.answers.length!==SHORT)return
+  if(draft&&!replace){
+    dialog('已有未完成的测试',`<p>当前进度为 ${answered()} / ${quizSize()} 题。补答会用这份 40 题报告替换未完成的进度，已保存的报告不变。</p>
+      <div class="dialog-actions"><button class="secondary" data-act="close">取消</button><button data-act="replaceToExtend" data-i="${index}" class="primary">替换进度并补答</button></div>`)
+    return
+  }
+  draft={at:SHORT,answers:[...r.answers,...Array(TOTAL-SHORT).fill(null)]}
+  quiz(SHORT)
+}
+function compareVersions(r,axes){
+  if(r.answers.length===SHORT){
+    const index=records.indexOf(r)
+    return index<0?'':`<section class="extension"><div><b>想再试几个不同的场景？</b><p>沿用这 40 个回答，每个维度补 4 题，约 3 分钟。</p></div>
+      <button class="secondary" data-act="extend" data-i="${index}">补答 16 题 ${icon('arrow',18)}</button></section>`
+  }
+  const base=evaluate(r.answers.slice(0,SHORT)).axes
+  return `<details class="accordion comparison"><summary>补充的 16 题对结果有什么影响？${icon('down',18)}</summary>
+    <table aria-label="前 40 题与全部 56 题的方向对比"><thead><tr><th>维度</th><th>前 40 题</th><th>全部 56 题</th></tr></thead>
+      <tbody>${axes.map((d,i)=>`<tr><th>${d.title}</th><td>${resultTitle(base[i])}</td><td>${resultTitle(d)}</td></tr>`).join('')}</tbody></table>
+    <p>两列共用前 40 个回答。如果某一项变了，可以展开该维度的答题明细，看看自己在哪些场景下会换一种做法。这个对照无法检验哪个版本更准。</p></details>`
+}
+function report(r){
+  const {axes,type}=evaluate(r.answers)
+  const unclear=axes.filter(x=>x.near).map(x=>x.id.split('').join('/'))
+  const messages=[]
+  if(type.includes('?'))messages.push('“?” 表示可计分的回答不足。')
+  if(type.includes('X'))messages.push('“X” 表示两边得分相同。')
+  if(unclear.length)messages.push(`${unclear.join('、')} 两边很接近，建议同时看看两边的描述。`)
+  const allClear=!messages.length
+  const summary=axes.map(d=>d.sparse||d.tied?d.id+' 待定':(d.near?'略偏':'')+d.names[d.side])
+  const profile=type==='XXXX'?'四个维度两边得分都一样。这次没有足够的方向差异来概括成四个字母。':type==='????'?'四个维度都缺少可计分的回答，暂时无法判断偏好。':allClear?`比如要和朋友一起出游，你可能更喜欢${type[0]==='E'?'边聊边想去哪里':'先自己想想去哪里，再跟大家聊'}。挑地点时，${type[1]==='S'?'实际去过的人讲的细节':'每个地方能带来的新体验'}更吸引你。做决定时，你可能会先${type[2]==='T'?'比较各个方案的利弊':'问问大家最在意什么'}，也更喜欢${type[3]==='J'?'早点把行程敲定':'给行程留点变化的空间'}。`:messages.join('')
+  layout('result',`<div class="report">
+    <div class="progress-head"><button data-act="home">${icon('back',17)}返回首页</button><span>${r.answers.length} 题版 · ${dateLabel(r.time)}</span></div>
+    <div class="report-intro">
+     <h1>你的性格偏好</h1>
+     <div class="type-code">${twinkles}${type==='????'?'回答不足':type==='XXXX'?'四组持平':type}${twinkles}</div>
+     ${type==='????'||type==='XXXX'?'':`<strong class="summary"><span>${summary.slice(0,2).join(' · ')}</span><span>${summary.slice(2).join(' · ')}</span></strong>`}
+     <p>${profile}</p>
+     <div class="operations"><button class="primary" data-act="print">${icon('print',18)}打印 / 存为 PDF</button>
+       <button class="secondary" data-act="restart">${icon('swap',18)}重新测试</button></div>
+    </div>
+    ${compareVersions(r,axes)}
+    <div class="details-header"><h2>四个维度的偏好</h2><button class="link" data-act="sources">怎么计分？${icon('help',16)}</button></div>
+    <p class="reading">${type==='????'?`每个维度至少需要 ${minValid(r.answers.length)} 道可计分的回答。`:'圆点越靠近一端，表示这次回答越偏向那边。'}偏好没有优劣，分数也不代表能力。</p>
+    ${axes.map(axisResult).join('')}
+    <p class="endnote">本报告由芽问岛原创情境题生成，未经样本验证，仅供自我探索。${local?'':'当前浏览器无法保存记录，请在关闭页面前打印或存为 PDF。'}</p>
+  </div>`)
+}
+function menu(){
+  dialog('芽问岛',`<div class="mobile-actions"><button data-act="home">人格测试 ${icon('arrow')}</button><button data-act="sources">理论依据 ${icon('book')}</button><button data-act="faq">常见问题 ${icon('help')}</button></div>`)
+}
+const actions={
+  close:()=>modal.close(),home:()=>home(),menu,faq,sources,demo,try:tryIt,axis:axisInfo,records:recordsView,
+  extend:i=>extendReport(i),replaceToExtend:i=>extendReport(i,true),
+  start,restart:()=>draft?askReset(false):start(),confirmRestart:()=>{draft=null;start()},
+  pick,prev:()=>quiz(draft.at-1),next:step,grid,goto:quiz,report:i=>report(records[i]),
+  print:()=>window.print(), erase:()=>askReset(true),confirmErase:()=>{
+    try{localStorage.removeItem(STORE);lastState=null}catch{if(local){notify('浏览器无法清除记录');return}}
+    draft=null;records=[];autoNext=true;home();notify('已清除测试记录')
+  }
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-act]')
+  if(!b||b.disabled||syncState())return
+  cancelStep()
+  actions[b.dataset.act](Number(b.dataset.i))
+})
+modal.addEventListener('click',e=>{
+  if(e.target!==modal)return
+  const b=modal.getBoundingClientRect()
+  if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close()
+})
+modal.addEventListener('close',()=>{if(!modal.open)modal.replaceChildren()})
+document.addEventListener('change',e=>{
+  if(e.target.id==='length'&&LENGTHS.includes(Number(e.target.value))){
+    preferred=Number(e.target.value)
+    $('#duration').textContent=`约 ${duration(preferred)} 分钟`
+  }
+  if(e.target.id==='auto'){cancelStep();autoNext=e.target.checked;save()}
+})
+document.addEventListener('keydown',e=>{
+  if(page!=='quiz'||modal.open||e.altKey||e.metaKey||e.ctrlKey||e.repeat||syncState())return
+  if(/^[1-5]$/.test(e.key)) pick(Number(e.key)-1)
+  else if(e.key==='ArrowLeft'&&draft.at>0)quiz(draft.at-1)
+  else if(e.key==='ArrowRight'&&draft.answers[draft.at]!==null)step()
+  else return
+  e.preventDefault()
+})
+document.addEventListener('pointerdown',cancelStep)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelStep()})
+initTransfer()
+home(false)
+
+</script>
+</body>
+</html>
